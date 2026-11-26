@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.py[cod]
+.cache/
+.pytest_cache/
+.ruff_cache/
+
+# Experiment outputs and local course reports
+/artifacts/
+/docs/reports/
+
+# Local settings and credentials
+.env
+.env.*
+!.env.example
+/.aws/

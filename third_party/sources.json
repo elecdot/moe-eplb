@@ -1,0 +1,52 @@
+[
+  {
+    "local_path": "third_party/eplb/eplb.py",
+    "repository": "deepseek-ai/EPLB",
+    "commit": "d52c72d5b2f2fb4c41afbf8eb21366820239913d",
+    "upstream_path": "eplb.py",
+    "git_blob_sha1": "26c3987ff019db83a46fd65d186c7ebc4e82913d",
+    "url": "https://github.com/deepseek-ai/EPLB/blob/d52c72d5b2f2fb4c41afbf8eb21366820239913d/eplb.py",
+    "terminal_newline": true,
+    "sha256": "25b37ccd83aef2369c68f2b4bb596608a4f289956d97d9a3504bfd3159459e29"
+  },
+  {
+    "local_path": "third_party/deepinfer/policy.py",
+    "repository": "deepseek-ai/DeepInfer",
+    "commit": "a679bb86ce36e883a98a97733492b686e5b9a08e",
+    "upstream_path": "deepinfer/model_executor/eplb/policy.py",
+    "git_blob_sha1": "25e7877054e4604f1e3635f23a3e47bfd3246ecd",
+    "url": "https://github.com/deepseek-ai/DeepInfer/blob/a679bb86ce36e883a98a97733492b686e5b9a08e/deepinfer/model_executor/eplb/policy.py",
+    "terminal_newline": true,
+    "sha256": "52241603827a1a1d19a395d48f5d618a7336fd1ceee631127e6782c644f736dc"
+  },
+  {
+    "local_path": "third_party/eplb/LICENSE",
+    "repository": "deepseek-ai/EPLB",
+    "commit": "d52c72d5b2f2fb4c41afbf8eb21366820239913d",
+    "upstream_path": "LICENSE",
+    "git_blob_sha1": "995061f1ee54a8cb65e8bb90ad59b58027e59c6b",
+    "url": "https://github.com/deepseek-ai/EPLB/blob/d52c72d5b2f2fb4c41afbf8eb21366820239913d/LICENSE",
+    "terminal_newline": false,
+    "sha256": "0cea1d13524d5fef8bf4e4ca656b48e5db4276a12b4993f84d24456d70d43ef4"
+  },
+  {
+    "local_path": "third_party/eplb/README.upstream.md",
+    "repository": "deepseek-ai/EPLB",
+    "commit": "d52c72d5b2f2fb4c41afbf8eb21366820239913d",
+    "upstream_path": "README.md",
+    "git_blob_sha1": "aa3a6c8eab2979c7bb12f215a35acb564baf3c28",
+    "url": "https://github.com/deepseek-ai/EPLB/blob/d52c72d5b2f2fb4c41afbf8eb21366820239913d/README.md",
+    "terminal_newline": true,
+    "sha256": "897fa18b928858d6f4241fa910377125fbbc16fba8868b8c121eb5a8c30336ef"
+  },
+  {
+    "local_path": "third_party/deepinfer/LICENSE",
+    "repository": "deepseek-ai/DeepInfer",
+    "commit": "a679bb86ce36e883a98a97733492b686e5b9a08e",
+    "upstream_path": "LICENSE",
+    "git_blob_sha1": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64",
+    "url": "https://github.com/deepseek-ai/DeepInfer/blob/a679bb86ce36e883a98a97733492b686e5b9a08e/LICENSE",
+    "terminal_newline": true,
+    "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  }
+]

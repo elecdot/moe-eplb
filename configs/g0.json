@@ -1,0 +1,28 @@
+{
+  "stage": "G0-development-only",
+  "E": 32,
+  "G": 4,
+  "P": 40,
+  "N": 1024,
+  "top_k": 2,
+  "H": 32,
+  "R": 8,
+  "evaluation_steps": 256,
+  "development_seed": 0,
+  "scenarios": ["uniform", "fixed", "alternating", "burst", "migration"],
+  "generator": {
+    "hot_experts": 4,
+    "hot_weight": 12.0,
+    "base_weight": 1.0,
+    "alternation_period": 16,
+    "alternation_phase": 5,
+    "alternation_phase_stride": 7,
+    "burst_start": 64,
+    "burst_duration": 8,
+    "migration_start": 64
+  },
+  "timing_warmups": 3,
+  "timing_repeats": 15,
+  "threads": 1,
+  "formal_seeds_reserved_not_run": [100,101,102,103,104,105,106,107,108,109]
+}

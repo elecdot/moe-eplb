@@ -1,0 +1,104 @@
+{
+  "stage": "G1-frozen-core-not-executed",
+  "E": 32,
+  "G": 4,
+  "P": 40,
+  "N": 1024,
+  "top_k": 2,
+  "H": 32,
+  "R": 8,
+  "evaluation_steps": 256,
+  "scenarios": [
+    "uniform",
+    "fixed",
+    "alternating",
+    "burst",
+    "migration"
+  ],
+  "generator": {
+    "hot_experts": 4,
+    "hot_weight": 12.0,
+    "base_weight": 1.0,
+    "alternation_period": 16,
+    "alternation_phase": 5,
+    "alternation_phase_stride": 7,
+    "burst_start": 64,
+    "burst_duration": 8,
+    "migration_start": 64
+  },
+  "timing_warmups": 3,
+  "timing_repeats": 15,
+  "threads": 1,
+  "protocol_id": "core-v1",
+  "frozen_on": "2026-11-08",
+  "development_seeds": [
+    0,
+    1,
+    2
+  ],
+  "formal_seeds": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109
+  ],
+  "formal_strategy_runs": 200,
+  "strategies": [
+    "S0",
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "count_unit": "token-expert assignments per step; no probability normalization",
+  "history_interval": "[t-H,t)",
+  "application_interval": "[t,min(t+R,T))",
+  "initialization": "S0/S1 use same EPLB warmup mean; S0 then freezes; S2/S3 use their prescribed warmup inputs",
+  "zero_history": "retain prior valid plan; all-zero initialization raises explicit error",
+  "allow_same_expert_multiple_copies_on_one_device": true,
+  "analysis": {
+    "statistical_unit": "independent seed/trajectory within each scenario",
+    "primary": "per-trajectory mean B; paired differences",
+    "secondary": "per-trajectory p95 B; linear interpolation",
+    "paired_differences": [
+      "S1-S0",
+      "S2-S1",
+      "S2-S3"
+    ],
+    "negative_paired_difference": "first strategy has lower B",
+    "paired_bootstrap": {
+      "resample_unit": "paired seeds",
+      "resamples": 10000,
+      "rng_seed": 20261108,
+      "interval": "percentile 2.5 and 97.5; small-sample descriptive"
+    },
+    "movement": "half L1 between fixed-label device/expert multiplicity matrices; report C and C/P; initialization separate"
+  },
+  "formal_alternating_phases": {
+    "100": 1,
+    "101": 8,
+    "102": 15,
+    "103": 22,
+    "104": 29,
+    "105": 4,
+    "106": 11,
+    "107": 18,
+    "108": 25,
+    "109": 0
+  },
+  "generator_sampling": "torch.multinomial positive expert weights, k distinct experts without replacement per token; same trace for all strategies",
+  "freeze_reason": "G0 coverage, capacity, units, manual metrics, causal replay, mechanism and runtime checks passed; phase rule follows charter, not strategy ranking",
+  "evidence_run": "artifacts/g0/2026-11-08-run02",
+  "upstream_manifest_sha256": "cc3f6cea492c58362b8ebfe41ca7fbcdfb2788b6666324a6162ace6a754b90d2",
+  "decision_and_evaluator_sha256": {
+    "experiments/core.py": "eab5a8a00a2d0de23dec9f689d454aa3ca6690a87700b394676edf081c0676be",
+    "experiments/diagnostics.py": "ad2691cbcc60f118f444c548f3e93adabc85778c827f9684c12c45c383372cad",
+    "experiments/g0.py": "a2b47b9b8be86c838590d6ec632dc3d34c3a5c33ab662956ae423d469a713898"
+  },
+  "excluded": "No formal runs, sensitivity sweeps, real trace, GPU inference, or end-to-end speed claims in G0"
+}
