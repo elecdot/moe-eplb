@@ -1,0 +1,7 @@
+# Sensitivity after the primary readout
+
+The registered 32-permutation feature failed the natural held-out error criterion on DeepSeek. Its standard deviation across DeepSeek decisions was 0.01151, close to the RMS conditional Monte Carlo standard error of 0.01137. A precisely evaluated permutation expectation may behave differently.
+
+Before inspecting a higher-precision result, fix a secondary check at 512 common label permutations per fit window and 512 fresh permutations per actual 64-step future. Apply it to every development, DeepSeek and Sage decision. Keep the previously specified features, ridge penalty, batches and outcomes, replacing only the redraw feature and its stress reference. Refit on the original development requests. Report the held-out error difference and stress-error comparisons on both corpora irrespective of sign. This is a numerical sensitivity check after the registered test.
+
+The singleton trade intervention also yields an analytical ambiguity bound. A natural window and each traded version have identical per-row count multisets and per-expert histograms. Any estimator that sees only the layouts, past and these future summaries must give the same answer on both. On a fair choice between these two futures its absolute error is at least half their absolute contrast difference in expectation. Its squared error is at least one quarter of the squared difference. We will report these averages over the prescribed interventions. These are bounds for the constructed two-branch experiment. Its branch probabilities are an assumption.
