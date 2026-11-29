@@ -1,0 +1,164 @@
+\documentclass{article}
+\pdftrailerid{}
+\usepackage{microtype,graphicx,booktabs,amsmath,amssymb,xurl}
+\usepackage[hidelinks,hyperfootnotes=false]{hyperref}
+\newcommand{\theHalgorithm}{\arabic{algorithm}}
+\usepackage[accepted]{mlsys2026}
+\hypersetup{pdfauthor={},pdfsubject={Independent workshop research draft}}
+\mlsystitlerunning{What Load Marginals Miss in MoE Replica Placement}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\diff}{\Delta}
+\begin{document}
+\twocolumn[
+\mlsystitle{What Load Marginals Miss in MoE Replica Placement}
+\begin{mlsysauthorlist}\textit{Independent research draft}\end{mlsysauthorlist}
+\mlsyskeywords{mixture of experts, expert parallelism, replica placement, workload shift}
+\vskip 0.18in
+\begin{abstract}
+Which experts peak together can change the value of a replica layout even when every expert has the same load histogram as before. We give an exact two-expert overlap law and a six-expert construction separating the value of joint load information from a greedy packer's failure to use it. In a controlled four-device replay, exposing a packer to individual historical steps instead of repeated means decreases future peak-to-mean load by 0.395 when hot partners persist, but increases it by 0.029 after independent regrouping, with the same replicas available. On 320 held-out DeepSeek requests and 70 prompts from a second checkpoint, a trade that preserves every expert's histogram and every step's load multiset weakens the placement benefit by 0.0032 and 0.0118 respectively. The preferred layout reverses in 33\% and 27\% of the corresponding natural--traded window pairs. A prespecified layout score estimated from randomly relabeled past loads fails to improve prediction on the primary corpus. The intervention identifies information that matters to placement, while the frozen score gives no reliable basis for switching layouts on the primary corpus.
+\end{abstract}
+]
+\fancyhead[C]{\small\bfseries What Load Marginals Miss in MoE Replica Placement}
+\fancyhead[R]{\small\thepage}
+
+\section{The decision at issue}
+A mixture-of-experts (MoE) router assigns a token to a few experts. Several devices may hold copies of the same expert. When two busy experts share a device, the consequences depend both on their other resident devices and on the rule dividing their tasks between copies. A history of stepwise counts records which experts peaked together. A column mean forgets that relationship. A placement that fits yesterday's peaks must still serve tomorrow's assignments.
+
+This comparison has direct precedents. Anti-correlation placement has been tested on held-out batches, and 3D-MoE measures whether historical complementarity transfers to later windows or domains. An earlier companion study used DeepInfer's released allocator and packer to compare complete stepwise histories with repeated means. Under independent regrouping of synthetic hot experts, it observed a loss for the full-history policy only after redundant slots were introduced. Both policies improved in absolute terms when given more slots. That observation leaves open which use of the slots created the relative penalty~\citep{huang2024efficient,pan2026complementarity,deepseek2026deepinfer}.
+
+We ask three questions. Can two layouts with identical replication budgets trade places in a ranking solely through the way they share ranks or dispatch tasks? How much usable information does an exact packing decision lose when its input contains only means? Finally, on recorded routes, does preserving the marginal load distributions suffice to preserve the realized benefit of a history-fitted layout? The last question differs from forecasting its benefit before an update. We test both on disjoint requests and report a negative result for the primary forecast.
+
+\paragraph{Model and intervention.}
+One MoE layer has $E$ experts, $G$ homogeneous devices (ranks) and $P$ physical slots. A device holds $K=P/G$ copies. Let $m_{ge}$ count copies of expert $e$ on rank $g$, $r_e=\sum_g m_{ge}\geq1$ and $W_{ge}=m_{ge}/r_e$. Under equal fractional sharing and unit work per assignment, for a nonempty count vector $x$ the modeled peak-to-mean load is
+\begin{equation}
+ B(W,x)=\frac{G\max_g(Wx)_g}{\sum_e x_e}.
+ \label{eq:b}
+\end{equation}
+The policy chooses one layout for an entire subsequent window. Reported scores average the per-step ratios. Multiple copies of the same expert may reside on one device in the release. Our two-hot proposition explicitly restricts each expert's copies to distinct devices.
+
+We call the mean-based replica allocator once and pass its \emph{same ordered replicas} to both versions of the packer. One sees the full recent count matrix and the other sees its column mean repeated to the same shape. DeepInfer greedily places each copy on a rank to minimize the sum of historical step peaks subject to capacity. The principal contrast $\diff$ is future mean $B$ with stepwise packing minus future mean $B$ with mean packing. Negative favors stepwise packing. The global allocator, release, scale of the counts and time of update are common to both arms~\citep{deepseek2026deepinfer}.
+
+\section{What a fixed layout can distinguish}
+\paragraph{Two hot experts.}
+Suppose two different experts receive one divisible unit of work apiece. All other demand is zero. Each hot expert resides on $r$ distinct devices, and their two sets of devices intersect on $o$ ranks. For equal splitting and for the best fractional split chosen after observing demand, respectively,
+\begin{align}
+ B_{\mathrm{equal}} &= \frac{G}{2r}\left(1+\mathbf1_{\{o>0\}}\right),
+ &
+ B_{\mathrm{best}} &= \frac{G}{2r-o}.
+ \label{eq:two}
+\end{align}
+Under equal splitting a shared device receives two contributions of $1/r$. Under flexible dispatch the union of $2r-o$ devices gives a lower bound of $2/(2r-o)$ on peak work. Assign that work to each exclusive rank and half that amount from each expert to each shared rank. Each expert exhausts its unit of work, attaining the bound.
+
+Now suppose each expert resides on exactly $r$ distinct ranks in each candidate layout, with common $E,G,K$ and $K$ distinct experts per rank. The overlaps summed across all expert pairs equal $G{K\choose2}$ by counting pairs on each device. Thus two balanced layouts have the same mean overlap under a uniform hot pair. If one spreads the overlap \emph{magnitudes} farther about that common mean in convex order, its expected flexible-dispatch peak weakly increases, since $1/(2r-o)$ is convex. Its expected equal-split peak weakly decreases, since the indicator in Equation~\ref{eq:two} agrees with the concave function $\min(1,o)$ on nonnegative integers. This sufficient comparison need not order every pair of layouts.
+
+For example, with four experts, four ranks and two copies per expert, write 01 for an expert with copies on ranks 0 and 1. The layout $(01,01,23,23)$ places experts in two clusters. Its six hot pairs have overlaps $0,0,0,0,2,2$. A cycle $(01,12,23,30)$ gives $0,0,1,1,1,1$. Under equal splitting their expected ratios are $4/3$ and $5/3$. With flexible dispatch they are $4/3$ and $11/9$. Each layout balances flat demand perfectly. We enumerated all 90 feasible labeled layouts, and checked each two-job split with six equal assignment units per active expert, which realize the halves and thirds in this example. Storage theory has long studied the overlaps in clustered and cyclic replica designs and their effects on capacity under adaptive assignment. Here changing dispatch alone reverses the ordering at one fixed demand law. Per-step split optimization is also a distinct engineering decision in MoE serving~\citep{aktas2021,aktas2023,li2026relief}.
+
+\paragraph{A limit of marginal summaries.}
+Consider a fixed pair of layouts and two possible future matrices $X,X'$ that share every expert's count histogram and every step's multiset of counts. A label-randomized reference for one layout is
+\begin{equation}
+ S(W,X)=T^{-1}\sum_t \E_\pi B(W,\pi x_t)
+ \label{eq:redraw}
+\end{equation}
+for a uniform permutation of expert labels. Every summand depends only on its row's multiset, so $S(W,X)=S(W,X')$. The equality also holds in expectation if one permutation is shared across the whole window. Such sharing changes the variance of a Monte Carlo estimate. If step totals are constant, the column histograms also fix every rank's \emph{mean} load.
+
+Let $d,d'$ be the realized differences between the two layouts on these futures. An estimator observing the layouts, their common past, the row multisets and the column histograms has identical inputs in both cases. If either future is chosen by a fair coin, its expected absolute error is at least $|d-d'|/2$ by the triangle inequality. Its expected squared error is at least $(d-d')^2/4$, attained at the midpoint. If the gaps have opposite signs, either fixed layout also incurs excess load on one branch. The smallest possible regret averaged over both branches is
+\begin{equation}
+ \frac{|d|+|d'|-|d+d'|}{4}.
+ \label{eq:regret}
+\end{equation}
+This is half the smaller absolute gap for a strict reversal and zero when one layout wins or ties on both branches. These are bounds for the specified two-branch experiment. To apply them to natural traffic would require a law for the unobserved branch. Section~\ref{sec:traces} constructs the paired futures directly from independently recorded requests.
+
+\section{Historical fit, allocation and optimization}
+\paragraph{Locating the regrouping penalty.}
+In the discovery workload, 32 experts are partitioned into eight groups of four. Each eight-step block activates every group once in random order. Active and inactive experts receive 288 and 32 assignments respectively. Every step sums to 2,048. Four historical blocks determine the layout. One future keeps the groups, while another draws an independent uniform partition. At a random step of the redraw every four-subset has the same probability. We integrate over all 35,960 subsets for each layout and average over the 32 previously studied historical draws. These are discovery results. The crossed cells were specified before computing them using the two native endpoints as checks.
+
+\begin{table*}[t]\centering
+\caption{Changes in future mean peak-to-mean load relative to mean input at both planner stages. Allocation-only changes the historical input to copy selection. Packing-only keeps the ordered copy list fixed. The interaction is the joint change minus both single-stage changes.}
+\label{tab:cross}
+\small\setlength{\tabcolsep}{7pt}
+\begin{tabular}{@{}rlrrrr@{}}\toprule
+Slots & Future partners & Allocation only & Packing only & Interaction & Both stages\\\midrule
+\input{cross}
+\\\bottomrule\end{tabular}
+\end{table*}
+
+With 40 slots the packing-only intervention shifted $B$ by $-0.39465$ on retained groups and $+0.02876$ on a redraw. The descriptive paired intervals across histories were $[-0.42590,-0.36401]$ and $[+0.02498,+0.03280]$. Allocation and packing interacted on the redraw, so their isolated penalties do not add to the joint penalty of $+0.02605$ (Table~\ref{tab:cross}). With 32 slots every expert has one copy and all equal-capacity placements have the same exactly integrated redraw score.
+
+The excess at 40 slots persists in some layouts whose mean device loads are identical. In 12 of the 32 fixed-allocation comparisons, both candidates have $\sum_e W_{ge}=8$ for each device, and so both balance the uniform mean perfectly. The stepwise packer had a larger redraw $B$ for all 12, by 0.03059 on average. In all 32 histories the mean packer spread the copies of every duplicated expert across devices. Its stepwise counterpart colocated two copies of at least one expert in 29 histories. Other aspects of the layout also changed. The stage intervention identifies a packing effect. The colocation count describes the resulting plans.
+
+\paragraph{An exact information gap.}
+A smaller case lets us distinguish the information available to a planner from its ability to optimize. Give six experts replica counts $(2,2,2,1,1,1)$ on three devices with three slots each. Enumerating per-expert integer allocations, enforcing capacity and removing rank permutations leaves 70 feasible layouts. Choose uniformly from the 15 perfect matchings of the six experts. Its three pairs take turns being hot. Each hot expert receives $h=8$ assignments and each cold expert $\ell\in\{0,4\}$. The future either keeps this matching or draws an independent uniform hot pair. Every expert has the same three-count histogram $\{h,\ell,\ell\}$ and every step has the same multiset of six counts under every matching.
+
+Any planner receiving only those labeled per-expert histograms and per-step multisets chooses a layout independently of the matching, even with private randomization. This also covers a planner receiving only the mean. Each possible hot pair belongs to three of the 15 matchings. Averaging retained loss over matchings therefore gives that fixed layout's uniform-pair loss. Its lowest attainable value, found by enumerating all 70 layouts, is $9/5$ for $\ell=0$ and $6/5$ for $\ell=4$. A planner knowing the matching attains $3/2$ and $9/8$, respectively, for every retained matching. Thus the sharp gains from knowing the partners in this family are $3/10$ and $3/40$. This comparison allows the best possible static packing with either information set.
+
+At $\ell=0$ even the released full-history greedy packer attains the historical optimum on all 15 matchings. Among exact ties, however, choosing the first layout in a fixed lexicographic ordering yields a mean redraw loss of 1.86, although every tie set contains a layout attaining the redraw optimum of 1.80. The greedy tie path happens to attain 1.80 on average. At $\ell=4$ the full greedy policy misses the historical optimum on five matchings, by $1/48$ on average across all fifteen. Exact optimization closes this gap, and the redraw loss of every historical minimizer is 1.20. A poor future layout can therefore arise among equally good historical solutions. Inadequate optimization has its own measurable signature in training loss.
+
+\begin{figure*}[t]\centering
+\includegraphics[width=.475\textwidth]{transfer-deepseek.pdf}\hfill
+\includegraphics[width=.475\textwidth]{transfer-sage.pdf}
+\caption{One line per disjoint ten-request batch, three layers and all decisions averaged within batch. Dark lines are cohort means. The same two historical plans face the natural future, four singleton-traded versions, and 32 expert-label permutations of that future. The last condition changes expert-specific marginals as well as their correspondence with the layouts.}
+\label{fig:windows}
+\end{figure*}
+
+\section{A test on later decode positions}
+\label{sec:traces}
+We specified the hypothesis, data split, transformations and analysis before scoring the confirmation requests. The proposed feature is the difference between Equation~\ref{eq:redraw} for two layouts, estimated on \emph{past} rows. It measures how those layouts respond to the past load shapes after randomly reassigning expert identities. Layouts learned on actual history still carry information about that history. The reference itself averages away the identity of the recurring partners.
+
+\paragraph{Data and timing.}
+The original ten batches of ten DeepSeek-V4-Flash-w8a8-mtp requests supply development data. From the same pinned release we exclude all original parent samples and select 80 new parents per task family (math, chat, agent and coding), using a fixed hash ordering. A second hash order gives 32 disjoint batches of ten. Each of the 512 output positions combines six expert choices per request into 60 assignments for each of layers 3, 22 and 42. A separate public Sage-A1.5 recording supplies 74 eligible prompts. We use the first 70 in a fixed hash ordering, in seven batches of ten. After excluding the last prefill position, each has 256 decode positions and eight expert choices. We use layers 0, 19 and 39 and retain the native top-$k$ of both checkpoints. These constructed batches align requests by decode position. The original arrival schedules are outside the replay~\citep{routes2026,sageroutes}.
+
+We use the same 256 experts, four devices and 320 copies on both datasets. At positions starting at 128 in steps of 64, the planner sees exactly the preceding 32 rows. This gives six decisions per layer per DeepSeek batch and two for Sage. Score fixed maps over the next 64 positions and, secondarily, their first eight. At each decision we compare stepwise and mean packing at the per-expert counts returned by the mean allocator. All candidate maps obey coverage and slot capacity. The 576 DeepSeek and 42 Sage confirmation decisions share requests within each batch.
+
+\paragraph{Identical marginals, changed partners.}
+To change the dependence between expert loads without changing either set of summaries, take two future rows $s,t$ and find columns with values $(1,0)$ and $(0,1)$. Exchange the row positions in an equal number of columns of each kind, chosen at random. Every step keeps its multiset. Every expert keeps its count histogram. Cells above one stay fixed. Each perturbed window uses 128 random row-pair draws, taking half of the smaller eligible count rounded up. We use four independent perturbations of each 64-step window and report their average. These trades change selected associations, including how singletons line up with higher counts. They are a designed intervention with no assumption of uniform mixing over possible matrices.
+
+\begin{table*}[t]\centering
+\caption{Natural 64-step device work and the marginal-preserving intervention. MM uses mean packing and MF uses stepwise packing with the same mean-based allocation. A positive traded-minus-natural shift means the stepwise packer's advantage shrinks. The moved fraction is half the count matrix's absolute change divided by total assignments. Intervals resample whole batches.}
+\label{tab:natural}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrr@{}}\toprule
+Corpus & Batches & MM & MF & Natural $\diff$ [95\%] & Traded minus natural [95\%] & Moved\\\midrule
+\input{natural}
+\\\bottomrule\end{tabular}
+\end{table*}
+
+Stepwise packing reduced natural $B$ by 0.00845 on DeepSeek and 0.02114 on Sage. Trading singleton associations weakened that benefit by 0.00321 and 0.01184. The traded differences were still negative on average, $-0.00524$ and $-0.00930$. The intervention moved approximately 41\% and 34\% of assignment mass, respectively (Table~\ref{tab:natural}). Each candidate has exactly the same mean rank loads before and after a trade. The step peaks change in magnitude despite fixed rank means. The identity of the busiest rank can change too. It establishes sensitivity of this particular placement contrast to joint arrangement.
+
+\begin{table*}[t]\centering
+\caption{Predicting the natural stepwise-minus-mean gap. All MSE columns are in units of $10^{-4}$. Accuracy is the percentage of non-tied decisions for which the forecast picks the lower-load layout, averaged within batch. Always MF always chooses stepwise packing.}
+\label{tab:pred}
+\small\setlength{\tabcolsep}{4.3pt}
+\begin{tabular}{@{}lrrrrrrr@{}}\toprule
+Corpus & Steps & Base MSE & Augmented MSE & Change [paired interval] & Base \% & Aug. \% & Always MF \%\\\midrule
+\input{forecast}
+\\\bottomrule\end{tabular}
+\end{table*}
+
+In the fair two-branch experiment of Section 2, averaging half the absolute natural-versus-traded gap \emph{before} averaging decisions gives an absolute-error lower bound of 0.00887 on DeepSeek and 0.00881 on Sage. The winner itself reversed in 768 of 2,304 DeepSeek natural--trade pairs and 46 of 168 Sage pairs (one tie per corpus, tolerance $10^{-12}$). Equation~\ref{eq:regret} gives an average unavoidable decision regret of 0.00125 and 0.00098 in this fair-branch experiment. As a concrete example, the first DeepSeek batch at layer 3 and position 128 gave $d=-0.00333$ on its natural future and $d'=+0.03288$ on its first trade. These descriptive counts reuse every natural decision four times. They quantify ambiguity for the constructed pairs. The frequency of such changes under natural traffic is unknown. For comparison we also randomly relabel all future expert IDs. This intervention can change each expert's own mean. Its mean contrasts were $-0.00135$ and $-0.00228$ (Figure~\ref{fig:windows}). The positive exact-redraw penalty on the synthetic four-hot workload did not carry over in magnitude or average sign to these relabeled recordings.
+
+
+
+\paragraph{Could the score forecast a natural decision?}
+Before each layout serves a future window, four comparison features are available. They are the two layouts' difference on the 32 fit steps, on the preceding disjoint 32 steps, at the mean fit vector, and at uniform demand. The proposed fifth feature averages their difference after 32 random label permutations of the fit window. We freeze two ridge regressions trained only on the original 100 requests, one with four features, one with five. Each horizon has its own fit. Features are standardized using development rows, the intercept is unpenalized, and the penalty is 0.1 times squared coefficient norm added to mean squared error. Both corpora are scored with the same frozen fits. A negative forecast chooses stepwise packing.
+
+The primary criterion was a lower mean squared error on natural 64-step DeepSeek windows, with the upper endpoint of the paired interval below zero. We average decisions and layers within batch, then resample batches 10,000 times. Intervals describe variability over these batches conditional on the fitted models, chosen layers, scheduling and randomization. They do not give independent replications at every position.
+
+
+The primary test failed. Adding the feature changed DeepSeek mean squared error by $+1.96\times10^{-7}$, with an interval spanning zero. The analogous 64-step effect on Sage was $-1.30\times10^{-5}$, although neither regressor changed the layout choice on either corpus. At this horizon both chose stepwise packing on every decision. The hindsight advantage of the better of the two layouts over always choosing stepwise packing was 0.00462 in $B$ for DeepSeek and 0.00192 for Sage. There was room to improve individual choices, but this score did not deliver the improvement (Table~\ref{tab:pred}).
+
+\paragraph{Numerical resolution and a zero baseline.}
+On the designed future-label shuffle, the prior-shuffle score's mean absolute error was 0.01126 for DeepSeek and 0.01218 for Sage. Compared with uniform-demand exposure its paired error changed by $-0.00390$ and $+0.00217$, respectively. Predicting a zero difference, a reviewer-requested comparison after the primary test, gave smaller errors of 0.00835 and 0.00712. The shuffle outcomes are close enough to zero that the baseline matters.
+
+The original DeepSeek prior-shuffle feature varied by 0.01151 (standard deviation across decisions), comparable to its RMS conditional Monte Carlo standard error of 0.01137. To test numerical sensitivity we increased both past and future draws to 512 and repeated the development-only fitting procedure without tuning. The DeepSeek feature's RMS standard error fell to 0.00285. Natural MSE changes were $+0.85\times10^{-6}$ [$-1.25,+2.83$ in the same units] and $+4.21\times10^{-6}$ [$-4.76,+15.51$] for DeepSeek and Sage. The prior-shuffle predictor also remained close to the zero baseline on shuffled futures, with absolute-error differences of $+0.00003$ and $+0.00044$ and both intervals spanning zero. A more precise feature and the original one agree on the lack of a demonstrated natural-window improvement on the primary corpus. Other summaries or forecasters remain open.
+
+\section{Implications and scope}
+Related work uses prefill demand to guide placement, allocates a replication memory budget across layers, or predicts which experts a workload will require. These decisions can be useful even when a layout's label-randomized risk has little predictive power. Our comparisons concern one released packer under common replica allocations. The six-expert enumeration establishes a value of joint information in a specified family across \emph{all} feasible packers. The recorded experiment establishes a response to a marginal-preserving perturbation for the tested planner on two checkpoints~\citep{yu2026patterns,zhao2026craft,deepseek2026deepinfer}.
+
+For a system choosing which expert statistics to keep, a useful test is to score the same candidate plans on two windows with the same marginal summaries and different associations. This reveals decision-relevant information that even a future summary would omit. When the two branches favor different layouts, an observer of the common marginal summaries can use only the same choice distribution on both branches. A signal about the arrangement of demand could distinguish them. The frozen natural-window test gives a separate answer about the particular historical score tried here. A deployment would also have to determine how its real dispatcher splits integer work, how changes in residency are implemented and how much time the busiest rank saves. The measured endpoint here is modeled device work.
+
+\paragraph{Artifact.}
+The separate \texttt{phase2/} artifact contains the design frozen at \texttt{b4746ab}, the development-only fits at \texttt{c7b035a}, fixed source IDs, raw plans, exact enumerations and a reproducible build. The companion course manuscript is archived at \texttt{90f6308}. The new confirmation and its workshop draft have separate provenance.
+
+\bibliography{references}
+\bibliographystyle{mlsys2026}
+\end{document}

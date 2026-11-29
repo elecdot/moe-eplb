@@ -1,6 +1,5 @@
 """Enumerate feasible fixed allocations and all historical minimizers before scoring futures."""
 import argparse
-from collections import Counter
 from itertools import combinations, product
 from pathlib import Path
 

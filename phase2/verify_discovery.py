@@ -1,4 +1,5 @@
 """Verify the crossed discovery scores using integer-valued rank loads and subset counts."""
+import argparse
 from collections import Counter
 import csv
 from fractions import Fraction
@@ -44,15 +45,15 @@ def exact_scores(slots, groups, high, low):
             Fraction(ranks*all_peaks, total*draws))
 
 
-def main():
+def main(data=DATA):
     config = json.loads((ROOT/"configs/study-v1.json").read_text())["pairing"]
     with gzip.open(ROOT/"results/reference/pairing.jsonl.gz", "rt") as stream:
         groups = {(r["P"],r["unit"]):r["past_partition"]
                   for r in map(json.loads,stream) if r["suite"]=="groups"}
-    with (DATA/"cells.csv").open() as stream:
+    with (data/"cells.csv").open() as stream:
         cells = {(int(r["P"]),int(r["seed"]),r["cell"],r["condition"]):float(r["mean_B"])
                  for r in csv.DictReader(stream)}
-    layouts = json.loads((DATA/"layouts.json").read_text())
+    layouts = json.loads((data/"layouts.json").read_text())
     verified = set()
     for r in layouts:
         key = (r["P"],r["seed"])
@@ -68,4 +69,6 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("directory",type=Path,nargs="?",default=DATA)
+    main(p.parse_args().directory)

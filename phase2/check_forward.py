@@ -2,7 +2,6 @@
 import argparse
 import csv
 import gzip
-import hashlib
 import json
 from pathlib import Path
 
