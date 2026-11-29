@@ -1,0 +1,2242 @@
+[
+  {
+    "parent": "agent-08-000041",
+    "id": "agent-08-000041@assistant-0014",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002541__agent-08-000041_assistant-0014.npy",
+    "sha256": "4c076510bec20c5880b1139759251a52dbe05590138a784bf09a852a976454af"
+  },
+  {
+    "parent": "math-01-000238",
+    "id": "math-01-000238@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000638__math-01-000238_assistant-0002.npy",
+    "sha256": "a083740defdbb6892f275fef59f043fd14298ba50f9260dcc858bb2b79b8386e"
+  },
+  {
+    "parent": "agent-08-000240",
+    "id": "agent-08-000240@assistant-0012",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002740__agent-08-000240_assistant-0012.npy",
+    "sha256": "f4dfe764bce6e6179985d550c0e57cca7f88ea1b33892ed9a4a2ef3ed4dabe41"
+  },
+  {
+    "parent": "math-01-000223",
+    "id": "math-01-000223@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000623__math-01-000223_assistant-0002.npy",
+    "sha256": "cff2435622c1fe3b0b27c58401c0245bcd5313e2e493a273026bf87e8c0fb0f9"
+  },
+  {
+    "parent": "coding_swe-09-000176",
+    "id": "coding_swe-09-000176@assistant-0108",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003176__coding_swe-09-000176_assistant-0108.npy",
+    "sha256": "c5d1762aa52213d5beea37f99aec22220811a5a4e1356eb4eab95943574a72b1"
+  },
+  {
+    "parent": "coding_swe-10-000169",
+    "id": "coding_swe-10-000169@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003669__coding_swe-10-000169_assistant-0002.npy",
+    "sha256": "5cd9d3c0972041663030ff7b216c0025d3301c3c442955b020ee16a736f3cd1e"
+  },
+  {
+    "parent": "math-00-000328",
+    "id": "math-00-000328@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000328__math-00-000328_assistant-0002.npy",
+    "sha256": "ee2ba87892e0188478ea882ad8a592e6ae31327736b7f295c8d10bc61aee5159"
+  },
+  {
+    "parent": "math-00-000012",
+    "id": "math-00-000012@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000012__math-00-000012_assistant-0002.npy",
+    "sha256": "6a8d28887f0ef4b4db85f710e65bf0ffb25c776d48b566887230911475a0342d"
+  },
+  {
+    "parent": "chat-03-000002",
+    "id": "chat-03-000002@assistant-0004",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001002__chat-03-000002_assistant-0004.npy",
+    "sha256": "6b329b6bef12850c5991bc02cc0665524196308992452ee1b33dae798575c259"
+  },
+  {
+    "parent": "agent-08-000335",
+    "id": "agent-08-000335@assistant-0006",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002835__agent-08-000335_assistant-0006.npy",
+    "sha256": "70011bdc9b9124f8d93eb747cf0aa5fefa060359ee43d0554f1c0219f020a259"
+  },
+  {
+    "parent": "math-02-000273",
+    "id": "math-02-000273@assistant-0010",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000973__math-02-000273_assistant-0010.npy",
+    "sha256": "ff1ce93ae8885aca47a3f8d988a01d85b900dbd59f15140a61b04df83f580d34"
+  },
+  {
+    "parent": "coding_swe-09-000224",
+    "id": "coding_swe-09-000224@assistant-0118",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003224__coding_swe-09-000224_assistant-0118.npy",
+    "sha256": "16b8029f4d78c61c989a79c022942bec4e9d3e992e2cdd797c1dfd5ffb8a5472"
+  },
+  {
+    "parent": "chat-04-000059",
+    "id": "chat-04-000059@assistant-0004",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001309__chat-04-000059_assistant-0004.npy",
+    "sha256": "dec49cd201b3b0f1d323aeee5105905ff2d99726e4580af6676fffb8ccb8b16c"
+  },
+  {
+    "parent": "coding_swe-09-000332",
+    "id": "coding_swe-09-000332@assistant-0092",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003332__coding_swe-09-000332_assistant-0092.npy",
+    "sha256": "3036aad551860a76717540a6e224e919b4a9973805fc122eaf529b1ff8bc2b44"
+  },
+  {
+    "parent": "agent-08-000082",
+    "id": "agent-08-000082@assistant-0020",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002582__agent-08-000082_assistant-0020.npy",
+    "sha256": "b8e91494d1e42989f854d8196cfd6e8d51bfdd6794a36bf8f0d00ae7b58137f6"
+  },
+  {
+    "parent": "agent-07-000038",
+    "id": "agent-07-000038@assistant-0002",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002038__agent-07-000038_assistant-0002.npy",
+    "sha256": "34c5bbea3c9ab2bd909511928ec2f6ed55aed291e5d9ca2b7a29d87ba3c5565b"
+  },
+  {
+    "parent": "math-01-000076",
+    "id": "math-01-000076@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000476__math-01-000076_assistant-0002.npy",
+    "sha256": "00f34dd628bd616710ef90be9066fcedb302eb2ae58f7841f2c2e9fdeaa3ab0a"
+  },
+  {
+    "parent": "chat-04-000151",
+    "id": "chat-04-000151@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001401__chat-04-000151_assistant-0002.npy",
+    "sha256": "1fa182b3e1b293754d79e210808a240b7de90c3404e31b96438b4dd20e0faaf0"
+  },
+  {
+    "parent": "math-01-000271",
+    "id": "math-01-000271@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000671__math-01-000271_assistant-0002.npy",
+    "sha256": "7b82b87a3f92e2701fc562f7aea6ec047337df15bd782134a0e5d58a3cdb9d46"
+  },
+  {
+    "parent": "math-02-000253",
+    "id": "math-02-000253@assistant-0030",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000953__math-02-000253_assistant-0030.npy",
+    "sha256": "e87c625e3fa807f4feb8013a7d39dd1d6075ddf97e66818a95d12ece81580b25"
+  },
+  {
+    "parent": "coding_swe-10-000301",
+    "id": "coding_swe-10-000301@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003801__coding_swe-10-000301_assistant-0002.npy",
+    "sha256": "0420c9ab0f4961d3e8182009a1393428a1482d0d403b4e720f49e3902631fb3d"
+  },
+  {
+    "parent": "coding_swe-09-000312",
+    "id": "coding_swe-09-000312@assistant-0084",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003312__coding_swe-09-000312_assistant-0084.npy",
+    "sha256": "21ea26b188c610e1bd5a2b042fb98201dc4e9c4807f546d8526ab58b85da031d"
+  },
+  {
+    "parent": "agent-08-000117",
+    "id": "agent-08-000117@assistant-0008",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002617__agent-08-000117_assistant-0008.npy",
+    "sha256": "5ff86ce5279b46e0b7192706940417455201cc74c19368eac816c49c7c827f06"
+  },
+  {
+    "parent": "chat-06-000178",
+    "id": "chat-06-000178@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001928__chat-06-000178_assistant-0002.npy",
+    "sha256": "44df809b4faa88f799c9e2d6386dc1274579dd9bf3d487425ddc88ce717a0d7a"
+  },
+  {
+    "parent": "chat-04-000109",
+    "id": "chat-04-000109@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001359__chat-04-000109_assistant-0002.npy",
+    "sha256": "7486af1d51b26b68dabf383acfdfdf035a025a7b4f370b697293c40624c8f45b"
+  },
+  {
+    "parent": "chat-06-000018",
+    "id": "chat-06-000018@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001768__chat-06-000018_assistant-0002.npy",
+    "sha256": "9f1764da2640a1600ddc860c461a97419b919a8884802ea321145ffef29891ee"
+  },
+  {
+    "parent": "coding_swe-09-000110",
+    "id": "coding_swe-09-000110@assistant-0084",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003110__coding_swe-09-000110_assistant-0084.npy",
+    "sha256": "5193331e40e6d5d31563fed984a4c60c543b1805815c39b2b626873c9d03c8df"
+  },
+  {
+    "parent": "chat-03-000000",
+    "id": "chat-03-000000@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001000__chat-03-000000_assistant-0002.npy",
+    "sha256": "ec71b92e5054a0030f600102bf6f26337bb9b971fff9493a21505d6b9524b6af"
+  },
+  {
+    "parent": "agent-07-000082",
+    "id": "agent-07-000082@assistant-0008",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002082__agent-07-000082_assistant-0008.npy",
+    "sha256": "30d0258e3b4a9257c273840514687d45192fe44c7cf2b9b6057a0d0052b833ae"
+  },
+  {
+    "parent": "coding_swe-09-000028",
+    "id": "coding_swe-09-000028@assistant-0158",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003028__coding_swe-09-000028_assistant-0158.npy",
+    "sha256": "7724413d67f9745dd77ccab065555d9fe8973161735b58f31409afdb9af204eb"
+  },
+  {
+    "parent": "chat-03-000044",
+    "id": "chat-03-000044@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001044__chat-03-000044_assistant-0002.npy",
+    "sha256": "7b81fdd973a3f70590f0c5516845a1fddee218da8992ef7d1d572990bd77522d"
+  },
+  {
+    "parent": "coding_swe-09-000086",
+    "id": "coding_swe-09-000086@assistant-0082",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003086__coding_swe-09-000086_assistant-0082.npy",
+    "sha256": "2efc7dcbf757fe0a6f1ce8e59a80a5bdccbe915526ee0dc3c665c120a31e81ae"
+  },
+  {
+    "parent": "coding_swe-09-000417",
+    "id": "coding_swe-09-000417@assistant-0102",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003417__coding_swe-09-000417_assistant-0102.npy",
+    "sha256": "2d055ba21a2b8b3e8c8578c7ff2573634f76f96f141118fae85f7065e940fa40"
+  },
+  {
+    "parent": "agent-07-000241",
+    "id": "agent-07-000241@assistant-0006",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002241__agent-07-000241_assistant-0006.npy",
+    "sha256": "78cc133af74b0a9df83b9ed00fdfdb89f35ecca0d9a43f1d8ec5263bb2b750c0"
+  },
+  {
+    "parent": "chat-06-000214",
+    "id": "chat-06-000214@assistant-0008",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001964__chat-06-000214_assistant-0008.npy",
+    "sha256": "509194d5951c6c5bb745b7c74445a36aec36db959c35d2a9fc9bb288d4801bab"
+  },
+  {
+    "parent": "agent-07-000144",
+    "id": "agent-07-000144@assistant-0002",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002144__agent-07-000144_assistant-0002.npy",
+    "sha256": "506ca30786ea530683285384eb73ce841c71d3a6f79059bc15b04c3d8384cc82"
+  },
+  {
+    "parent": "chat-03-000135",
+    "id": "chat-03-000135@assistant-0006",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001135__chat-03-000135_assistant-0006.npy",
+    "sha256": "d573428f2ec55fd9077ec9438f84fc8de61e214d6e4b1c1746da03f15846f919"
+  },
+  {
+    "parent": "chat-06-000109",
+    "id": "chat-06-000109@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001859__chat-06-000109_assistant-0002.npy",
+    "sha256": "90618f0e40b29742efe5aa803b347c7934294684759680306ee37999c5f0d814"
+  },
+  {
+    "parent": "agent-07-000239",
+    "id": "agent-07-000239@assistant-0010",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002239__agent-07-000239_assistant-0010.npy",
+    "sha256": "c65832e53aed9573219ee85bc48910e92fb69fa9e7b6247ff7b4e6b87a161f89"
+  },
+  {
+    "parent": "math-02-000277",
+    "id": "math-02-000277@assistant-0012",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000977__math-02-000277_assistant-0012.npy",
+    "sha256": "34e4de4efb1d6491f5434a3fc281cfc77773b8efaec465fb794d0395dfe0e730"
+  },
+  {
+    "parent": "coding_swe-10-000493",
+    "id": "coding_swe-10-000493@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003993__coding_swe-10-000493_assistant-0002.npy",
+    "sha256": "65bfe2dc62b0dea2715979ebcbb0064c1dc96ce966f3d32dfb46b252f7518b26"
+  },
+  {
+    "parent": "math-02-000137",
+    "id": "math-02-000137@assistant-0006",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000837__math-02-000137_assistant-0006.npy",
+    "sha256": "d946a1e0f5ba7592a1afc6faa63282ae3254558d8dc3117f677baf016f25a899"
+  },
+  {
+    "parent": "coding_swe-09-000334",
+    "id": "coding_swe-09-000334@assistant-0146",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003334__coding_swe-09-000334_assistant-0146.npy",
+    "sha256": "0e350fc9624841935cffd75d4463bf91032357fb02fd0a7038a1236e95513f51"
+  },
+  {
+    "parent": "chat-06-000244",
+    "id": "chat-06-000244@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001994__chat-06-000244_assistant-0002.npy",
+    "sha256": "d695b95868d4768bba9d49cf2b2662231ed5f6eb5aadb80f7b3ca9413243c6f2"
+  },
+  {
+    "parent": "chat-04-000117",
+    "id": "chat-04-000117@assistant-0006",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001367__chat-04-000117_assistant-0006.npy",
+    "sha256": "44e4e53cb00ea452139e750c9400c78da1b6b4b0ed36dc69141322591a0556bd"
+  },
+  {
+    "parent": "chat-04-000229",
+    "id": "chat-04-000229@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001479__chat-04-000229_assistant-0002.npy",
+    "sha256": "2fe4d25161dda603be71d314f7e843ebf1ca1fa19b1cf53890d62e5b91f39600"
+  },
+  {
+    "parent": "math-00-000244",
+    "id": "math-00-000244@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000244__math-00-000244_assistant-0002.npy",
+    "sha256": "b3fa9a99afa18eb4f8cddf5993c9e77a728ea33afd66df435d1b92234cba871f"
+  },
+  {
+    "parent": "math-00-000275",
+    "id": "math-00-000275@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000275__math-00-000275_assistant-0002.npy",
+    "sha256": "3c99862983bad4d4b1da8faf8afd45375161e7649394214d4c5fc5bcb2e13557"
+  },
+  {
+    "parent": "math-00-000033",
+    "id": "math-00-000033@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000033__math-00-000033_assistant-0002.npy",
+    "sha256": "558d3bd5f9562763edf47dc921343f7e309fe5285166de598dbe8a91171041fe"
+  },
+  {
+    "parent": "math-02-000115",
+    "id": "math-02-000115@assistant-0030",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000815__math-02-000115_assistant-0030.npy",
+    "sha256": "1fc9843536ceede479c1baba9e13506cc7e0b704e67bade5e65aa2edcf38811f"
+  },
+  {
+    "parent": "coding_swe-10-000181",
+    "id": "coding_swe-10-000181@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003681__coding_swe-10-000181_assistant-0002.npy",
+    "sha256": "99dde2c669eb8a7c6b92ff78a1a64165ada26806548406b66f4e5d253885d34f"
+  },
+  {
+    "parent": "math-01-000023",
+    "id": "math-01-000023@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000423__math-01-000023_assistant-0002.npy",
+    "sha256": "c3be062fb26244f2baf9c77468a460ec360c390c9e095922d74804913d88d46e"
+  },
+  {
+    "parent": "coding_swe-10-000307",
+    "id": "coding_swe-10-000307@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003807__coding_swe-10-000307_assistant-0002.npy",
+    "sha256": "b80c62c71c2243763894674bc734f6850a40a774660121c34ff509532ac752ad"
+  },
+  {
+    "parent": "math-00-000286",
+    "id": "math-00-000286@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000286__math-00-000286_assistant-0002.npy",
+    "sha256": "4636478187ec47e24b82ca1a1fe3a808d1d43b0cc9b9d5f7e1956dab3c92f248"
+  },
+  {
+    "parent": "math-01-000053",
+    "id": "math-01-000053@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000453__math-01-000053_assistant-0002.npy",
+    "sha256": "58e6c1c0006d604ee6f13cbf4a4d2e3ceb10513aa461ed9c85e2495ea961aead"
+  },
+  {
+    "parent": "chat-06-000083",
+    "id": "chat-06-000083@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001833__chat-06-000083_assistant-0002.npy",
+    "sha256": "56186808ee66f20dbfabaa85e6e0db1cc0d45420e6dfa79ee09c01670576ab36"
+  },
+  {
+    "parent": "coding_swe-09-000305",
+    "id": "coding_swe-09-000305@assistant-0158",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003305__coding_swe-09-000305_assistant-0158.npy",
+    "sha256": "f3f742d1183eabc6e9e3568965d7e83d21e8cf31aabbec8a3ad74b47a9851817"
+  },
+  {
+    "parent": "math-01-000270",
+    "id": "math-01-000270@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000670__math-01-000270_assistant-0002.npy",
+    "sha256": "72d69d8d9363914b49b7b96d24e16c32ecd15f7ef8901f20f9fdd20bd1ec453a"
+  },
+  {
+    "parent": "math-01-000087",
+    "id": "math-01-000087@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000487__math-01-000087_assistant-0002.npy",
+    "sha256": "8f90187084b58a03bae5531e7775601272df2214c410611e42641175715386ce"
+  },
+  {
+    "parent": "chat-05-000141",
+    "id": "chat-05-000141@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001641__chat-05-000141_assistant-0002.npy",
+    "sha256": "b598129ace95b48366ecf9ca968db86a1a88a32387dd6b070960ba04e9bf44d9"
+  },
+  {
+    "parent": "agent-08-000254",
+    "id": "agent-08-000254@assistant-0024",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002754__agent-08-000254_assistant-0024.npy",
+    "sha256": "aab87d7e1c360489fa2caa9260c5be5e71a90e552062daddf04f4b7300613c8a"
+  },
+  {
+    "parent": "math-01-000138",
+    "id": "math-01-000138@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000538__math-01-000138_assistant-0002.npy",
+    "sha256": "4ab4584d2b72702dc35a5410d5b82de3a972fb3447a1bd68ea2f0c35fa4ddacb"
+  },
+  {
+    "parent": "agent-07-000086",
+    "id": "agent-07-000086@assistant-0010",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002086__agent-07-000086_assistant-0010.npy",
+    "sha256": "526dd11580aee0d0748db93280eafb0f383531419cd7c31d946a31f6795971d1"
+  },
+  {
+    "parent": "agent-07-000225",
+    "id": "agent-07-000225@assistant-0004",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002225__agent-07-000225_assistant-0004.npy",
+    "sha256": "0853f16183da1c1a30d4568ebe8604f850aef7cb9ecb99d92d7d4f79464ccd61"
+  },
+  {
+    "parent": "math-02-000105",
+    "id": "math-02-000105@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000805__math-02-000105_assistant-0002.npy",
+    "sha256": "10fdbd53d7a70c16b40037dd72f97a2529d986dfeb83a908210e980b820a8536"
+  },
+  {
+    "parent": "math-00-000276",
+    "id": "math-00-000276@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000276__math-00-000276_assistant-0002.npy",
+    "sha256": "cd4f484cc439f742fb6e03df7e987578738bf8b388c70c8ebe4b97c5d7776edc"
+  },
+  {
+    "parent": "math-01-000012",
+    "id": "math-01-000012@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000412__math-01-000012_assistant-0002.npy",
+    "sha256": "3a9cce6d06f5900e2b4d89380f9a3ad1ece2fa5c5b9f4857b38325e5ed1e26f3"
+  },
+  {
+    "parent": "agent-07-000362",
+    "id": "agent-07-000362@assistant-0008",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002362__agent-07-000362_assistant-0008.npy",
+    "sha256": "be333a143f0cd3d88d26b3109e4f4e76cf17fefbec08ad889c66e9e719e77bfc"
+  },
+  {
+    "parent": "coding_swe-09-000216",
+    "id": "coding_swe-09-000216@assistant-0068",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003216__coding_swe-09-000216_assistant-0068.npy",
+    "sha256": "b52a629f164602709ef33754771ae860071a5319a6aafbf7a068ae6d705bc5b4"
+  },
+  {
+    "parent": "coding_swe-10-000022",
+    "id": "coding_swe-10-000022@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003522__coding_swe-10-000022_assistant-0002.npy",
+    "sha256": "e471059e094e28245258626568ea527c689201c14778bf45244967b1992b979a"
+  },
+  {
+    "parent": "math-01-000047",
+    "id": "math-01-000047@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000447__math-01-000047_assistant-0002.npy",
+    "sha256": "c95739690b8c1d4ace6063dfb90e6b41038a082661ea124364ed7c96313cc982"
+  },
+  {
+    "parent": "agent-07-000220",
+    "id": "agent-07-000220@assistant-0006",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002220__agent-07-000220_assistant-0006.npy",
+    "sha256": "253d3c4081f8d83fdcc9eef9abce6837ddec9b034cbd26ac7e46de43eb959ec1"
+  },
+  {
+    "parent": "chat-05-000124",
+    "id": "chat-05-000124@assistant-0006",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001624__chat-05-000124_assistant-0006.npy",
+    "sha256": "8839a05cf2384c812422596c61d9673488f2fd76a825dfad175318dfd682753e"
+  },
+  {
+    "parent": "coding_swe-10-000189",
+    "id": "coding_swe-10-000189@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003689__coding_swe-10-000189_assistant-0002.npy",
+    "sha256": "f75cc5c89ee437213970828d1692dbf14cb73d146329884b6c53a5343d1708e9"
+  },
+  {
+    "parent": "agent-08-000320",
+    "id": "agent-08-000320@assistant-0030",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002820__agent-08-000320_assistant-0030.npy",
+    "sha256": "15c5a9cba25d33dca6bf998a88c329db6950a3494650a2678b856bf26c8159bc"
+  },
+  {
+    "parent": "chat-04-000140",
+    "id": "chat-04-000140@assistant-0006",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001390__chat-04-000140_assistant-0006.npy",
+    "sha256": "89dfb333cb00b2cbdc64709b86dc854af61ee41063cd07fa386bdbf6a360694d"
+  },
+  {
+    "parent": "agent-08-000498",
+    "id": "agent-08-000498@assistant-0010",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002998__agent-08-000498_assistant-0010.npy",
+    "sha256": "7477918e89429b46897a80828602807116bb339f116e3ee9600fdd62597f228c"
+  },
+  {
+    "parent": "math-02-000058",
+    "id": "math-02-000058@assistant-0006",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000758__math-02-000058_assistant-0006.npy",
+    "sha256": "a4cd89f9ff5571ad706186031b6385d3164ac55ddd2c26786f4f9f2e686ff993"
+  },
+  {
+    "parent": "math-00-000000",
+    "id": "math-00-000000@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000000__math-00-000000_assistant-0002.npy",
+    "sha256": "223bd97adbefb646dee6e424c8b4573bb0b5f176e8915f4218d9686663654682"
+  },
+  {
+    "parent": "coding_swe-10-000349",
+    "id": "coding_swe-10-000349@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003849__coding_swe-10-000349_assistant-0002.npy",
+    "sha256": "657e2d0e580d2b2cd030f2dd882f745c0506c5d259b51e43551d30989ccac02c"
+  },
+  {
+    "parent": "coding_swe-10-000323",
+    "id": "coding_swe-10-000323@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003823__coding_swe-10-000323_assistant-0002.npy",
+    "sha256": "4a4b8e72d8578615371cc347947eb0d40d4e7fb73f0c06513562b3fa756dda73"
+  },
+  {
+    "parent": "agent-08-000141",
+    "id": "agent-08-000141@assistant-0014",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002641__agent-08-000141_assistant-0014.npy",
+    "sha256": "bdf659e910b2a66f166ffcf75fcb350250192a899518290550cd377638254215"
+  },
+  {
+    "parent": "coding_swe-09-000297",
+    "id": "coding_swe-09-000297@assistant-0160",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003297__coding_swe-09-000297_assistant-0160.npy",
+    "sha256": "d59dcca05e9b2fb12811ff6521df7250b3457257a56459667f44202596a34c65"
+  },
+  {
+    "parent": "agent-08-000196",
+    "id": "agent-08-000196@assistant-0020",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002696__agent-08-000196_assistant-0020.npy",
+    "sha256": "87344d053e15ac6eda3c3900011a3245efca279ca3708183c5ba5261f486805e"
+  },
+  {
+    "parent": "agent-08-000027",
+    "id": "agent-08-000027@assistant-0010",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002527__agent-08-000027_assistant-0010.npy",
+    "sha256": "2694aab47e3b9a2f2308995243bc9b7de5474e7193a87bd77f47bfbac998c482"
+  },
+  {
+    "parent": "coding_swe-09-000391",
+    "id": "coding_swe-09-000391@assistant-0190",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003391__coding_swe-09-000391_assistant-0190.npy",
+    "sha256": "917751d4a9346efe50549fbf7591455405888a515e8c46b71b4ef49f73c0c423"
+  },
+  {
+    "parent": "agent-08-000078",
+    "id": "agent-08-000078@assistant-0014",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002578__agent-08-000078_assistant-0014.npy",
+    "sha256": "27d22f8f4de2b2c7b520eec5fea9d598302bb5edb028d1e432bff0a840dd98b4"
+  },
+  {
+    "parent": "chat-06-000161",
+    "id": "chat-06-000161@assistant-0006",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001911__chat-06-000161_assistant-0006.npy",
+    "sha256": "623a9bc33371b24c6b2627618fc32e359ccc94dd83cf03cf1e2ce27131155458"
+  },
+  {
+    "parent": "agent-07-000224",
+    "id": "agent-07-000224@assistant-0006",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002224__agent-07-000224_assistant-0006.npy",
+    "sha256": "136bf8707600df6d2a2856cb929fcf89969f23259bcd90c8eaaf4db263fff878"
+  },
+  {
+    "parent": "coding_swe-09-000231",
+    "id": "coding_swe-09-000231@assistant-0114",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003231__coding_swe-09-000231_assistant-0114.npy",
+    "sha256": "c513fc95cc5a819f9b11d20137642e39a44f5be7002e2bcfe15d34254f774005"
+  },
+  {
+    "parent": "chat-03-000143",
+    "id": "chat-03-000143@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001143__chat-03-000143_assistant-0002.npy",
+    "sha256": "59e2edfb2c0cf8d123e56f1d8aa689681fbcd865ef84e8ce977e8c95adb97a14"
+  },
+  {
+    "parent": "chat-04-000026",
+    "id": "chat-04-000026@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001276__chat-04-000026_assistant-0002.npy",
+    "sha256": "77f64c8906d9a475bc404fd83cfdef23318ec529ecb3924c2387728339dbac6f"
+  },
+  {
+    "parent": "math-00-000153",
+    "id": "math-00-000153@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000153__math-00-000153_assistant-0002.npy",
+    "sha256": "aa50d6f93b5cbf1f7a9ca19f9970bc41bd3abebd7f169d461b0f1e93a20ec2ff"
+  },
+  {
+    "parent": "math-01-000126",
+    "id": "math-01-000126@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000526__math-01-000126_assistant-0002.npy",
+    "sha256": "a0e12ead14dd77734e4f2df58243f0674d13a4d931d3428bc8b8c6e66c25b2aa"
+  },
+  {
+    "parent": "chat-03-000088",
+    "id": "chat-03-000088@assistant-0008",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001088__chat-03-000088_assistant-0008.npy",
+    "sha256": "69795734365b3f1fd77c3c1485af31fdf687409e3238c56fee34114507b6b8da"
+  },
+  {
+    "parent": "coding_swe-09-000122",
+    "id": "coding_swe-09-000122@assistant-0136",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003122__coding_swe-09-000122_assistant-0136.npy",
+    "sha256": "b59e0924f6f1efe83c1f5e182ced8d86917eceab152cb35811d7d6019728fa02"
+  },
+  {
+    "parent": "chat-05-000002",
+    "id": "chat-05-000002@assistant-0006",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001502__chat-05-000002_assistant-0006.npy",
+    "sha256": "f2693d40b4c6baf176adc91fd26ee7ab8e0de01991892a6079286cc8c39f607f"
+  },
+  {
+    "parent": "math-00-000007",
+    "id": "math-00-000007@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000007__math-00-000007_assistant-0002.npy",
+    "sha256": "66bd0cb1ba6f605f185a7660d4d0a125ea15e186146c3453f40e539090d2f1d9"
+  },
+  {
+    "parent": "coding_swe-10-000247",
+    "id": "coding_swe-10-000247@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003747__coding_swe-10-000247_assistant-0002.npy",
+    "sha256": "cc0b5a1437fe831af7274962a811d35578c6c96ffc13c8e772b9d4b62fec5c7a"
+  },
+  {
+    "parent": "coding_swe-09-000196",
+    "id": "coding_swe-09-000196@assistant-0084",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003196__coding_swe-09-000196_assistant-0084.npy",
+    "sha256": "a32838ec22cd13b991067904a56867b7040cb61280573e387cb836ab78f1d9da"
+  },
+  {
+    "parent": "chat-03-000204",
+    "id": "chat-03-000204@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001204__chat-03-000204_assistant-0002.npy",
+    "sha256": "34a90ad9edd824c3914ff75016747b2f58bc155b70aaa4453b9c6015a6c7a5b2"
+  },
+  {
+    "parent": "coding_swe-10-000047",
+    "id": "coding_swe-10-000047@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003547__coding_swe-10-000047_assistant-0002.npy",
+    "sha256": "ff9b602f8fd2ee53cd73c8a787cbcc61767d7b43a231ded66027f1dc48bb89e4"
+  },
+  {
+    "parent": "chat-05-000148",
+    "id": "chat-05-000148@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001648__chat-05-000148_assistant-0002.npy",
+    "sha256": "a41594aba66ea5a6ee7ea0e8f1b134abf4f56e82ee78d38f2fbc4f1f412cc766"
+  },
+  {
+    "parent": "math-01-000137",
+    "id": "math-01-000137@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000537__math-01-000137_assistant-0002.npy",
+    "sha256": "165254c0e51d09aa095cc21a6aa7971fd3166af160b1341313b2225c45a248b5"
+  },
+  {
+    "parent": "chat-04-000021",
+    "id": "chat-04-000021@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001271__chat-04-000021_assistant-0002.npy",
+    "sha256": "2c6ed225ac77f1be041ece818c7f1afa50b32a06fb09380855e6dbee08096fe7"
+  },
+  {
+    "parent": "chat-05-000010",
+    "id": "chat-05-000010@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001510__chat-05-000010_assistant-0002.npy",
+    "sha256": "30a45e79f564cfab9c61adcd556fc7e64736316f82445eb3ab3494e626aaef7f"
+  },
+  {
+    "parent": "coding_swe-10-000019",
+    "id": "coding_swe-10-000019@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003519__coding_swe-10-000019_assistant-0002.npy",
+    "sha256": "d4ecce9b660d8c20d4e7921a189157ef3cf21a08f63fde086f414aa30751dd40"
+  },
+  {
+    "parent": "agent-07-000032",
+    "id": "agent-07-000032@assistant-0002",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002032__agent-07-000032_assistant-0002.npy",
+    "sha256": "4675516a56b7fae6b8c54bf634ea0e10d9688b58ada7c814361270dba8728c90"
+  },
+  {
+    "parent": "agent-07-000261",
+    "id": "agent-07-000261@assistant-0004",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002261__agent-07-000261_assistant-0004.npy",
+    "sha256": "4df51a362ae1da081c70cf2f17b954f0c7fd013e142e0aaf11b6ceeccab3d1f0"
+  },
+  {
+    "parent": "math-00-000266",
+    "id": "math-00-000266@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000266__math-00-000266_assistant-0002.npy",
+    "sha256": "9e6c76003ec7f2b7c0508c2a0f0ce4b13aaa11b9dace3af0f7ced4b18f3ec3e8"
+  },
+  {
+    "parent": "agent-08-000161",
+    "id": "agent-08-000161@assistant-0012",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002661__agent-08-000161_assistant-0012.npy",
+    "sha256": "c4909583636e12c4aadb399f8dc6bed4f313698d1d1d1e89fa90aaabe4060d9e"
+  },
+  {
+    "parent": "agent-07-000408",
+    "id": "agent-07-000408@assistant-0012",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002408__agent-07-000408_assistant-0012.npy",
+    "sha256": "9fbb916ec8bbca1168fb9c7c71d2143eca6af0fc8fd75c2ff1f9b993db952788"
+  },
+  {
+    "parent": "coding_swe-09-000454",
+    "id": "coding_swe-09-000454@assistant-0126",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003454__coding_swe-09-000454_assistant-0126.npy",
+    "sha256": "e444e7cc3a4f9a62333e66ef7e158359c348f35fda5fc2da10fea0cf87644312"
+  },
+  {
+    "parent": "math-00-000109",
+    "id": "math-00-000109@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000109__math-00-000109_assistant-0002.npy",
+    "sha256": "b4f7f019e0c95e6256d3c2dff80b37fbc2b6d2a210c1368c3ebb06e9969febdb"
+  },
+  {
+    "parent": "chat-04-000089",
+    "id": "chat-04-000089@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001339__chat-04-000089_assistant-0002.npy",
+    "sha256": "884dc2d7359fc94e6c98251a224a3afb92ad489588aaee21b864e19d754aa1d9"
+  },
+  {
+    "parent": "agent-07-000381",
+    "id": "agent-07-000381@assistant-0002",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002381__agent-07-000381_assistant-0002.npy",
+    "sha256": "867c369ab2628e06271afe885dd95a260fdfa21852961c1ae7dd2a1e20e4540a"
+  },
+  {
+    "parent": "math-00-000133",
+    "id": "math-00-000133@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000133__math-00-000133_assistant-0002.npy",
+    "sha256": "74d4734c06817443e7ce559f28daacd4d6f1777b90be97216806faffc69186b0"
+  },
+  {
+    "parent": "agent-07-000347",
+    "id": "agent-07-000347@assistant-0006",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002347__agent-07-000347_assistant-0006.npy",
+    "sha256": "ae6b1daaaa440ebd99e40173a43dd1f220ac1beb6526d00579b59d303ce18461"
+  },
+  {
+    "parent": "chat-03-000219",
+    "id": "chat-03-000219@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001219__chat-03-000219_assistant-0002.npy",
+    "sha256": "a6ede5b685a20e267254b57d378a2ccb4dd94b086492d83ade638234434e1bd9"
+  },
+  {
+    "parent": "chat-03-000180",
+    "id": "chat-03-000180@assistant-0004",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001180__chat-03-000180_assistant-0004.npy",
+    "sha256": "268f40f676c376cc3741f4d4102a149d244dcf45447d7f5907f41a3fcbb104da"
+  },
+  {
+    "parent": "chat-03-000147",
+    "id": "chat-03-000147@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001147__chat-03-000147_assistant-0002.npy",
+    "sha256": "e4f5520ae825135f37f4d6a81374e3310247c8b2fbc58a9beeda21d3b41fd0d5"
+  },
+  {
+    "parent": "math-02-000258",
+    "id": "math-02-000258@assistant-0006",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000958__math-02-000258_assistant-0006.npy",
+    "sha256": "810c0213021d6b272b2ab969d33b63d450fc5d6785450883a2acbd7fc8087b13"
+  },
+  {
+    "parent": "math-02-000099",
+    "id": "math-02-000099@assistant-0008",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000799__math-02-000099_assistant-0008.npy",
+    "sha256": "f32af7b2b0111746fe848b6f489037c170fe0970ef79933e4c4bb8c12b0c1773"
+  },
+  {
+    "parent": "chat-06-000144",
+    "id": "chat-06-000144@assistant-0006",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001894__chat-06-000144_assistant-0006.npy",
+    "sha256": "928f52123424babbd4fcc00b23ba68facd49bfb29cdf326531b4a9194e78d931"
+  },
+  {
+    "parent": "math-02-000074",
+    "id": "math-02-000074@assistant-0008",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000774__math-02-000074_assistant-0008.npy",
+    "sha256": "caeeb3c5ad34717d1d2225552b8f4f798daae2b3a1d3c7f787ddfca8a7924cf4"
+  },
+  {
+    "parent": "coding_swe-09-000418",
+    "id": "coding_swe-09-000418@assistant-0118",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003418__coding_swe-09-000418_assistant-0118.npy",
+    "sha256": "01979213aa6770a5759e313d776e9726fa98285f3964ae097e032e1b0e81cc56"
+  },
+  {
+    "parent": "agent-08-000247",
+    "id": "agent-08-000247@assistant-0004",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002747__agent-08-000247_assistant-0004.npy",
+    "sha256": "6af384dd9fc6ecd50fcced4fa867051777766585f8cf3b372224052d6b216274"
+  },
+  {
+    "parent": "coding_swe-09-000348",
+    "id": "coding_swe-09-000348@assistant-0106",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003348__coding_swe-09-000348_assistant-0106.npy",
+    "sha256": "76ddf9ecc1f59a87dd38718927571f450df3e68dbad6a900255ca9199f83e0d3"
+  },
+  {
+    "parent": "agent-07-000488",
+    "id": "agent-07-000488@assistant-0006",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002488__agent-07-000488_assistant-0006.npy",
+    "sha256": "c1c8e3c929fc96b0be56b1d45863af9bb4bab924702b2f7ba01da55c73cd3307"
+  },
+  {
+    "parent": "chat-04-000122",
+    "id": "chat-04-000122@assistant-0004",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001372__chat-04-000122_assistant-0004.npy",
+    "sha256": "3ab0942c4c53605dc427c9cbf816edad25f92d88d8232d4c541476dfbe08902f"
+  },
+  {
+    "parent": "math-01-000089",
+    "id": "math-01-000089@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000489__math-01-000089_assistant-0002.npy",
+    "sha256": "de9cc0a45cd92b48bf72ea412c865cd17f2ac3e62b6f43d6ab3941e02f11233e"
+  },
+  {
+    "parent": "math-02-000071",
+    "id": "math-02-000071@assistant-0004",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000771__math-02-000071_assistant-0004.npy",
+    "sha256": "6088150ef1b54a193ba99242088959e8878076d9c42f971b437f4667b8fc230f"
+  },
+  {
+    "parent": "coding_swe-10-000422",
+    "id": "coding_swe-10-000422@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003922__coding_swe-10-000422_assistant-0002.npy",
+    "sha256": "b485c0ff7eaefcd55d987bf3ac4d231a8741662e776331ba21efb01f82e36201"
+  },
+  {
+    "parent": "agent-07-000395",
+    "id": "agent-07-000395@assistant-0008",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002395__agent-07-000395_assistant-0008.npy",
+    "sha256": "2b6699c597ab12b49034ad7b81e217aee1b07f140ea467f1009463a7c62eca84"
+  },
+  {
+    "parent": "math-02-000084",
+    "id": "math-02-000084@assistant-0010",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000784__math-02-000084_assistant-0010.npy",
+    "sha256": "fb366e5a980aed41c361817511beb7d6b5d4327f7408d41eaaf07a608fe5a35c"
+  },
+  {
+    "parent": "math-00-000046",
+    "id": "math-00-000046@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000046__math-00-000046_assistant-0002.npy",
+    "sha256": "f54f189967ee40609df3dbb37ae1539484e560008d6780c99a48d054bf5308fb"
+  },
+  {
+    "parent": "agent-07-000288",
+    "id": "agent-07-000288@assistant-0004",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002288__agent-07-000288_assistant-0004.npy",
+    "sha256": "64497f0d19fd76178c97a627b3ebd1c1decc760f21172d1b1389b2ccec206986"
+  },
+  {
+    "parent": "coding_swe-09-000258",
+    "id": "coding_swe-09-000258@assistant-0138",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003258__coding_swe-09-000258_assistant-0138.npy",
+    "sha256": "b08a5fd174c5c6aee983a6757365ebaaab3ec338bc445e00bae9ce1ab9026051"
+  },
+  {
+    "parent": "agent-08-000132",
+    "id": "agent-08-000132@assistant-0020",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002632__agent-08-000132_assistant-0020.npy",
+    "sha256": "e5096340c1c64b20a161f295689babca35d3cffa2f34a4106f4633c792eec152"
+  },
+  {
+    "parent": "math-02-000255",
+    "id": "math-02-000255@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000955__math-02-000255_assistant-0002.npy",
+    "sha256": "42afc619b064a6af5dc5d50e0681d7b63fe00f4654686f11638f68910fd0f386"
+  },
+  {
+    "parent": "math-00-000270",
+    "id": "math-00-000270@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000270__math-00-000270_assistant-0002.npy",
+    "sha256": "e7fd092778cb17cbb9fb605a5722fb83268bbe63f18f48c74ee9e7d1e9e43e9d"
+  },
+  {
+    "parent": "chat-06-000222",
+    "id": "chat-06-000222@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001972__chat-06-000222_assistant-0002.npy",
+    "sha256": "ce717b13cb5060df4099c7d16ed6f77150b4e75b007f25d587cd12ce68d7fe20"
+  },
+  {
+    "parent": "coding_swe-09-000459",
+    "id": "coding_swe-09-000459@assistant-0098",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003459__coding_swe-09-000459_assistant-0098.npy",
+    "sha256": "d0173eebca5079e940c81bdabd88536a146628699e8802502d47bd25dd8eef66"
+  },
+  {
+    "parent": "agent-07-000377",
+    "id": "agent-07-000377@assistant-0006",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002377__agent-07-000377_assistant-0006.npy",
+    "sha256": "7233a57974af03c55be78defa8f412e7dceff67456ff2e1425b4acd517e65b73"
+  },
+  {
+    "parent": "agent-07-000324",
+    "id": "agent-07-000324@assistant-0016",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002324__agent-07-000324_assistant-0016.npy",
+    "sha256": "5d04df0fec0fc1c68555ed5947c7364afde4927e7cdb3aef8d183c517932e30f"
+  },
+  {
+    "parent": "agent-07-000010",
+    "id": "agent-07-000010@assistant-0002",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002010__agent-07-000010_assistant-0002.npy",
+    "sha256": "07dd98d57c7f9cee530c9865b45ea9e57ee4615bd2c5bb60ec86a6edf8e9e5ba"
+  },
+  {
+    "parent": "agent-08-000206",
+    "id": "agent-08-000206@assistant-0026",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002706__agent-08-000206_assistant-0026.npy",
+    "sha256": "b752414f812627b704694872743f85ac077f90081364d06e4b231c6d17223c76"
+  },
+  {
+    "parent": "coding_swe-10-000026",
+    "id": "coding_swe-10-000026@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003526__coding_swe-10-000026_assistant-0002.npy",
+    "sha256": "6cfe4d509f1f61a6221d0493f45521f174c1ac11f853ea73dee21faaf08565ff"
+  },
+  {
+    "parent": "coding_swe-09-000109",
+    "id": "coding_swe-09-000109@assistant-0130",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003109__coding_swe-09-000109_assistant-0130.npy",
+    "sha256": "a3d2c51fd023a1ffe5e21714c0f59d7b7d667a3a91f21b49d3be308cff0825b3"
+  },
+  {
+    "parent": "agent-08-000432",
+    "id": "agent-08-000432@assistant-0014",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002932__agent-08-000432_assistant-0014.npy",
+    "sha256": "ab7ca5cfed2a13428ac0843305922f6d32c058ef970220f49aeabce7a6281be8"
+  },
+  {
+    "parent": "chat-05-000024",
+    "id": "chat-05-000024@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001524__chat-05-000024_assistant-0002.npy",
+    "sha256": "51a390a0dd9c5342947ea8b3b5635fd107d3447031436e0534cf8bae909cfbb7"
+  },
+  {
+    "parent": "chat-06-000167",
+    "id": "chat-06-000167@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001917__chat-06-000167_assistant-0002.npy",
+    "sha256": "78f2eaa47df776d3dbe46eae79ae755ba6fcd41abecb52e5fe5ebc6de2a233d2"
+  },
+  {
+    "parent": "coding_swe-09-000234",
+    "id": "coding_swe-09-000234@assistant-0084",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003234__coding_swe-09-000234_assistant-0084.npy",
+    "sha256": "07a05dd0add933ba822b23a7479bb109cba6c439b35e960e42fad3d5344e5e6d"
+  },
+  {
+    "parent": "chat-06-000204",
+    "id": "chat-06-000204@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001954__chat-06-000204_assistant-0002.npy",
+    "sha256": "76783830b8fedd2b5264ed4beccf6484eddf1f2317bd353a45ff368199a17ebd"
+  },
+  {
+    "parent": "math-00-000051",
+    "id": "math-00-000051@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000051__math-00-000051_assistant-0002.npy",
+    "sha256": "fb86344479d8a1145a8884087d984f32d139aead86a9bbc00cdf02986fabd7e4"
+  },
+  {
+    "parent": "math-02-000052",
+    "id": "math-02-000052@assistant-0008",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000752__math-02-000052_assistant-0008.npy",
+    "sha256": "9760b145cb7677a7798ebf353802affd373b78e619d88d4452bc14170dec0e24"
+  },
+  {
+    "parent": "chat-06-000079",
+    "id": "chat-06-000079@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001829__chat-06-000079_assistant-0002.npy",
+    "sha256": "196fd6b578356c9b1a63b8f2a51315d14ac5b4d6312612d87318dd082a6f383b"
+  },
+  {
+    "parent": "agent-08-000350",
+    "id": "agent-08-000350@assistant-0018",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002850__agent-08-000350_assistant-0018.npy",
+    "sha256": "f9122d418832da7be8cb1ebefb8ab1902904e3c4e417ca4dd3aeaef1fa40a4e5"
+  },
+  {
+    "parent": "agent-08-000375",
+    "id": "agent-08-000375@assistant-0014",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002875__agent-08-000375_assistant-0014.npy",
+    "sha256": "1d8b3667da467547c5fa1e34046b689bd4dc88f3202c42d6398f22771f906e20"
+  },
+  {
+    "parent": "chat-03-000161",
+    "id": "chat-03-000161@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001161__chat-03-000161_assistant-0002.npy",
+    "sha256": "e1412f119e6d53130a4107ec9cd5ebd085928ca552239f104e9a245fd49b5a93"
+  },
+  {
+    "parent": "coding_swe-10-000256",
+    "id": "coding_swe-10-000256@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003756__coding_swe-10-000256_assistant-0002.npy",
+    "sha256": "419600be9de5d69b345b6d91082c1954814021778dca91d8ac394ac4afafff1a"
+  },
+  {
+    "parent": "chat-03-000220",
+    "id": "chat-03-000220@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001220__chat-03-000220_assistant-0002.npy",
+    "sha256": "a0557906bac6f5c6b0111d251930a1d3fd3305a644e5fbea14f676843593fc29"
+  },
+  {
+    "parent": "agent-08-000018",
+    "id": "agent-08-000018@assistant-0010",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002518__agent-08-000018_assistant-0010.npy",
+    "sha256": "b377db8860d426a50474895740edba3127ae4f870addad08fc5cb868088e96da"
+  },
+  {
+    "parent": "agent-07-000073",
+    "id": "agent-07-000073@assistant-0016",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002073__agent-07-000073_assistant-0016.npy",
+    "sha256": "99b4d9d6398ca5d1788fc9da87801e4f072b5be9ae27fa7f3bfbde3776b722c8"
+  },
+  {
+    "parent": "coding_swe-10-000447",
+    "id": "coding_swe-10-000447@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003947__coding_swe-10-000447_assistant-0002.npy",
+    "sha256": "cb9d386a6d6748d9eba889f7dede60154083e6dd0228bb5725ee45692928e861"
+  },
+  {
+    "parent": "math-00-000256",
+    "id": "math-00-000256@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000256__math-00-000256_assistant-0002.npy",
+    "sha256": "ad5565400bf9ed0f700d0a85a6541dddb996dd07487858adbbe554f38154d85f"
+  },
+  {
+    "parent": "agent-08-000190",
+    "id": "agent-08-000190@assistant-0020",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002690__agent-08-000190_assistant-0020.npy",
+    "sha256": "34fad323137357e23bcdcd02ce082fc9160fa4637de4067fa88c41eae73e3495"
+  },
+  {
+    "parent": "chat-06-000213",
+    "id": "chat-06-000213@assistant-0012",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001963__chat-06-000213_assistant-0012.npy",
+    "sha256": "7d48255f1e56f9b2ccf5da5d9057dbe3027836e6765e865dbb20858f8f43fe61"
+  },
+  {
+    "parent": "coding_swe-09-000112",
+    "id": "coding_swe-09-000112@assistant-0096",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003112__coding_swe-09-000112_assistant-0096.npy",
+    "sha256": "f1f014a1bffc432663f199ed3eed8c515485dc48954c9d151a44e671d95c6392"
+  },
+  {
+    "parent": "coding_swe-10-000178",
+    "id": "coding_swe-10-000178@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003678__coding_swe-10-000178_assistant-0002.npy",
+    "sha256": "a30774d3dd415b7f2259688c9790fa29b078e110f323f19e1f995c9967ea1bd6"
+  },
+  {
+    "parent": "math-01-000001",
+    "id": "math-01-000001@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000401__math-01-000001_assistant-0002.npy",
+    "sha256": "cc3df512ef9d447306d509833e577d40c7e8cc281958436535880da1c4bf2954"
+  },
+  {
+    "parent": "chat-06-000104",
+    "id": "chat-06-000104@assistant-0004",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001854__chat-06-000104_assistant-0004.npy",
+    "sha256": "7c0726a5df5753a08c48268f331d22e6164014f73a57bcc48b4b0457f3597b22"
+  },
+  {
+    "parent": "math-02-000097",
+    "id": "math-02-000097@assistant-0008",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000797__math-02-000097_assistant-0008.npy",
+    "sha256": "72b1ebd05b78944ab2e9a9d11d3b97770c86bd6fadf577b2eb1f4af0b4803a40"
+  },
+  {
+    "parent": "math-01-000101",
+    "id": "math-01-000101@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000501__math-01-000101_assistant-0002.npy",
+    "sha256": "296378d08986ffd9216480d8c955c5b8544fab4139f6a2391370e0ac2cdaaf28"
+  },
+  {
+    "parent": "chat-05-000154",
+    "id": "chat-05-000154@assistant-0004",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001654__chat-05-000154_assistant-0004.npy",
+    "sha256": "78252c5e30786f49bc9beb96e66a0fc1794b2c88b14afe4549166707eade184f"
+  },
+  {
+    "parent": "agent-07-000204",
+    "id": "agent-07-000204@assistant-0002",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002204__agent-07-000204_assistant-0002.npy",
+    "sha256": "a6cf440517fdafaf01cec906587caebdbda1f9ac80b4f82ba9a41c9b79b404f1"
+  },
+  {
+    "parent": "math-01-000074",
+    "id": "math-01-000074@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000474__math-01-000074_assistant-0002.npy",
+    "sha256": "c7c0a5783c4dd2283ca4577156c598727a8f822f3c0c4234fbab69ab1476bf6d"
+  },
+  {
+    "parent": "coding_swe-10-000214",
+    "id": "coding_swe-10-000214@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003714__coding_swe-10-000214_assistant-0002.npy",
+    "sha256": "4fe403ee928d486653d9823be8576c4a090cabdc0930950fec602c641b0bf1df"
+  },
+  {
+    "parent": "chat-04-000165",
+    "id": "chat-04-000165@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001415__chat-04-000165_assistant-0002.npy",
+    "sha256": "605192e767e96a29c1ffdec7681153210093c47ad58f32b9ca15897774610a0a"
+  },
+  {
+    "parent": "coding_swe-09-000372",
+    "id": "coding_swe-09-000372@assistant-0086",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003372__coding_swe-09-000372_assistant-0086.npy",
+    "sha256": "c1bedf836d42041ea8a914561ec80d80dde129f4676c7f7eba5871f1e067e34e"
+  },
+  {
+    "parent": "agent-07-000016",
+    "id": "agent-07-000016@assistant-0002",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002016__agent-07-000016_assistant-0002.npy",
+    "sha256": "ef0ba01bee5692e0f4e589bc73f4296a833455fe69da359352774b4ef758c29d"
+  },
+  {
+    "parent": "chat-06-000216",
+    "id": "chat-06-000216@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001966__chat-06-000216_assistant-0002.npy",
+    "sha256": "f7d43d51524be17c94cc3dce3a59683f632b677e17671680ba4c2c67293d50b4"
+  },
+  {
+    "parent": "agent-07-000256",
+    "id": "agent-07-000256@assistant-0008",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002256__agent-07-000256_assistant-0008.npy",
+    "sha256": "d7448499f0838016c8ef5dd813e9e81b949490501184c73aef06dd08621d1a78"
+  },
+  {
+    "parent": "agent-08-000126",
+    "id": "agent-08-000126@assistant-0006",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002626__agent-08-000126_assistant-0006.npy",
+    "sha256": "c3a4c170b2252b0cd95462366fc10765fd5e89c1131fca886ae2bdac53228f19"
+  },
+  {
+    "parent": "coding_swe-10-000067",
+    "id": "coding_swe-10-000067@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003567__coding_swe-10-000067_assistant-0002.npy",
+    "sha256": "7f353032e51e63e50ae765d512226bacfae099bd35b4e3861408f054d46ec3a2"
+  },
+  {
+    "parent": "coding_swe-09-000239",
+    "id": "coding_swe-09-000239@assistant-0124",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003239__coding_swe-09-000239_assistant-0124.npy",
+    "sha256": "660ac36e5c3707c2c21585f90880f7767fff9cdb928ff829dd4a081e8fc45316"
+  },
+  {
+    "parent": "coding_swe-10-000344",
+    "id": "coding_swe-10-000344@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003844__coding_swe-10-000344_assistant-0002.npy",
+    "sha256": "bcc95c58114fc0d8cef4fd8d2cad5700a784ae2400d935081a58d1185477648a"
+  },
+  {
+    "parent": "agent-08-000185",
+    "id": "agent-08-000185@assistant-0012",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002685__agent-08-000185_assistant-0012.npy",
+    "sha256": "f77009a2eeb447b44792601902ba4815cfbdfa447ab425d1ac04831bf0dd3b5a"
+  },
+  {
+    "parent": "agent-08-000091",
+    "id": "agent-08-000091@assistant-0008",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002591__agent-08-000091_assistant-0008.npy",
+    "sha256": "6e96fb15cf4fea623b09db3cca149394295b8a9a833f9fbcb693be2cc0a228e0"
+  },
+  {
+    "parent": "agent-07-000279",
+    "id": "agent-07-000279@assistant-0006",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002279__agent-07-000279_assistant-0006.npy",
+    "sha256": "e9c94dc8f82ca5575645d69e61fa61aa594fc33d9b59d90b2eda89422653e367"
+  },
+  {
+    "parent": "chat-06-000247",
+    "id": "chat-06-000247@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001997__chat-06-000247_assistant-0002.npy",
+    "sha256": "385e4d3342d6e65eb540cdc9a39a49b62fe7210fb8f9ca5e7c1134795c4fab55"
+  },
+  {
+    "parent": "agent-07-000128",
+    "id": "agent-07-000128@assistant-0008",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002128__agent-07-000128_assistant-0008.npy",
+    "sha256": "9c63d687cdc6e7af228056fc9560b929542fc4ec353011a47e99c2e67fd2d3e7"
+  },
+  {
+    "parent": "agent-07-000270",
+    "id": "agent-07-000270@assistant-0002",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002270__agent-07-000270_assistant-0002.npy",
+    "sha256": "b4b1d6e7a0ecc1b545a10a3f15930770b3d25bba109358ec8e168f2b4f5491f3"
+  },
+  {
+    "parent": "chat-03-000191",
+    "id": "chat-03-000191@assistant-0010",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001191__chat-03-000191_assistant-0010.npy",
+    "sha256": "6e51f5f12ed0dc44c40fb78d9e64d010316488ef37b24e54d18ace2bc9e6193a"
+  },
+  {
+    "parent": "chat-06-000092",
+    "id": "chat-06-000092@assistant-0004",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001842__chat-06-000092_assistant-0004.npy",
+    "sha256": "4d253b67991ff0546aaa4a67125da0ea4c6c98688c0913483f5a5a09090c7792"
+  },
+  {
+    "parent": "coding_swe-10-000407",
+    "id": "coding_swe-10-000407@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003907__coding_swe-10-000407_assistant-0002.npy",
+    "sha256": "d317d06ea9ebb6d475d9ba4caed291dca4d2568a103c8298b5f480eb6400d9d7"
+  },
+  {
+    "parent": "chat-05-000097",
+    "id": "chat-05-000097@assistant-0006",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001597__chat-05-000097_assistant-0006.npy",
+    "sha256": "ec74feecdabf88d1ca51fa3df061d0d7dc172d8d6201144c5e454294c0a6ca8f"
+  },
+  {
+    "parent": "math-02-000029",
+    "id": "math-02-000029@assistant-0008",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000729__math-02-000029_assistant-0008.npy",
+    "sha256": "907a0b6e51bfcecdb62332730d8411c8bed41ec7056ebcfbc3dc48b85a449b3a"
+  },
+  {
+    "parent": "chat-04-000178",
+    "id": "chat-04-000178@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001428__chat-04-000178_assistant-0002.npy",
+    "sha256": "a56e9d36ef96ee7b12087b78c58a0323e7cbb4f4d3b0b5503630b30e1a9b27f1"
+  },
+  {
+    "parent": "chat-04-000137",
+    "id": "chat-04-000137@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001387__chat-04-000137_assistant-0002.npy",
+    "sha256": "3da3a6af24e86980255e58931eeca65e91bece6a5027798b961cf3b5ea59dc13"
+  },
+  {
+    "parent": "chat-04-000069",
+    "id": "chat-04-000069@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001319__chat-04-000069_assistant-0002.npy",
+    "sha256": "43398bfb1b6d9e98a716afbe0bf525524cce447c63dbaac438bbc4051faae455"
+  },
+  {
+    "parent": "agent-07-000125",
+    "id": "agent-07-000125@assistant-0010",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002125__agent-07-000125_assistant-0010.npy",
+    "sha256": "25b262c638e197ca08ddfec67c6b122bb292324e12a00e43779efe055f5fcb13"
+  },
+  {
+    "parent": "agent-07-000130",
+    "id": "agent-07-000130@assistant-0016",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002130__agent-07-000130_assistant-0016.npy",
+    "sha256": "f69aa25ec63ef2ea35c1223de13bbe60fcb54866050bafe74bc901122b0f06e3"
+  },
+  {
+    "parent": "math-01-000258",
+    "id": "math-01-000258@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000658__math-01-000258_assistant-0002.npy",
+    "sha256": "f7c3e134b5a956a13d1575bac5f32ffdf410ca0db7e632e3a8ca11803d302dc3"
+  },
+  {
+    "parent": "chat-04-000047",
+    "id": "chat-04-000047@assistant-0006",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001297__chat-04-000047_assistant-0006.npy",
+    "sha256": "f8d3b19624d5e5e4528d8757e1b20179b17b165e1086eda140883dda3d76b00a"
+  },
+  {
+    "parent": "math-01-000187",
+    "id": "math-01-000187@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000587__math-01-000187_assistant-0002.npy",
+    "sha256": "2875c0ec4e8dfd410898b5e7cce8a95c3ac2771fd338c09cd22c3b95eb12ee2a"
+  },
+  {
+    "parent": "chat-06-000246",
+    "id": "chat-06-000246@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001996__chat-06-000246_assistant-0002.npy",
+    "sha256": "175418ede931a3699c8d886b85a93bdc9c32b73b4a5010a12184fae85ba3630e"
+  },
+  {
+    "parent": "chat-05-000192",
+    "id": "chat-05-000192@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001692__chat-05-000192_assistant-0002.npy",
+    "sha256": "8758b1ea583532868428bf8b74acaf402d88d1e469031dcd6960e2a949db9bcb"
+  },
+  {
+    "parent": "coding_swe-09-000256",
+    "id": "coding_swe-09-000256@assistant-0134",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003256__coding_swe-09-000256_assistant-0134.npy",
+    "sha256": "3841113940671865fefc7410ced9ab0111136133ce31186b4493ff0bae93516e"
+  },
+  {
+    "parent": "math-00-000271",
+    "id": "math-00-000271@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000271__math-00-000271_assistant-0002.npy",
+    "sha256": "1a986c10a2147c0f64747bb0c7a26421c96725dd56044efba694dc33e813f8b3"
+  },
+  {
+    "parent": "coding_swe-10-000423",
+    "id": "coding_swe-10-000423@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003923__coding_swe-10-000423_assistant-0002.npy",
+    "sha256": "c1173c8e06627e5eac281f039c3df3551b8d38527d39cf4c1f032a9f4db9d773"
+  },
+  {
+    "parent": "agent-07-000405",
+    "id": "agent-07-000405@assistant-0004",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002405__agent-07-000405_assistant-0004.npy",
+    "sha256": "074810dfbcb8d58ce4b96b8889eb31e772ce320132b2fd0d14b3a9ff85991c65"
+  },
+  {
+    "parent": "math-02-000066",
+    "id": "math-02-000066@assistant-0030",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000766__math-02-000066_assistant-0030.npy",
+    "sha256": "d250f185db727de1e4feb242c21e94950729b31f8d1eaa388256de680e5ab316"
+  },
+  {
+    "parent": "coding_swe-10-000462",
+    "id": "coding_swe-10-000462@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003962__coding_swe-10-000462_assistant-0002.npy",
+    "sha256": "8b754116ad41d233af37e23cc4d400cda14eb2c9e42279b46c30a1e14bf6f6e0"
+  },
+  {
+    "parent": "agent-07-000166",
+    "id": "agent-07-000166@assistant-0002",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002166__agent-07-000166_assistant-0002.npy",
+    "sha256": "8e16cdd64ae19e34df72e29f650a50b3cbed028e6e36f2d4b4fcb36a2c844762"
+  },
+  {
+    "parent": "coding_swe-09-000313",
+    "id": "coding_swe-09-000313@assistant-0164",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003313__coding_swe-09-000313_assistant-0164.npy",
+    "sha256": "8828bab78752839013afd607f30e28c75c1b21e416beb42ddc17f2bc73818446"
+  },
+  {
+    "parent": "coding_swe-09-000440",
+    "id": "coding_swe-09-000440@assistant-0120",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003440__coding_swe-09-000440_assistant-0120.npy",
+    "sha256": "a02d2cc732b1a9798a7d3011dc3fda99cfc84dc8815a136fed43c17ee17cdcec"
+  },
+  {
+    "parent": "chat-04-000019",
+    "id": "chat-04-000019@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001269__chat-04-000019_assistant-0002.npy",
+    "sha256": "2ee794dd36485adea7b6115d136ae9fbe70f3f0de2d7534147116ff4fabd44c6"
+  },
+  {
+    "parent": "coding_swe-09-000495",
+    "id": "coding_swe-09-000495@assistant-0098",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003495__coding_swe-09-000495_assistant-0098.npy",
+    "sha256": "02c8f55dc7a0dabed92531a85006d27ba88dffadc8fedada7d076835510b38e6"
+  },
+  {
+    "parent": "coding_swe-10-000314",
+    "id": "coding_swe-10-000314@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003814__coding_swe-10-000314_assistant-0002.npy",
+    "sha256": "810e15e3230bcb7f65725ff549070887ccb44b45fb6a41de9b434b8733821c04"
+  },
+  {
+    "parent": "agent-08-000249",
+    "id": "agent-08-000249@assistant-0016",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002749__agent-08-000249_assistant-0016.npy",
+    "sha256": "06807b175fb8477aeaf3d3af993386a69e448bb05ab8e63110918742996f1341"
+  },
+  {
+    "parent": "coding_swe-10-000156",
+    "id": "coding_swe-10-000156@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003656__coding_swe-10-000156_assistant-0002.npy",
+    "sha256": "a091d367ee6b89315d10f9bc1d053ad13af86d5940e521129362c87db19a3050"
+  },
+  {
+    "parent": "math-00-000138",
+    "id": "math-00-000138@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000138__math-00-000138_assistant-0002.npy",
+    "sha256": "8911512a9ee7327b8eda1e13f75467671bcb763fc0d2954375784d82393fb8fe"
+  },
+  {
+    "parent": "agent-08-000239",
+    "id": "agent-08-000239@assistant-0010",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002739__agent-08-000239_assistant-0010.npy",
+    "sha256": "81b65cfc970b94218dec4d9954fb38d532019528164f21bebd40e4b2f780f990"
+  },
+  {
+    "parent": "agent-08-000070",
+    "id": "agent-08-000070@assistant-0036",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002570__agent-08-000070_assistant-0036.npy",
+    "sha256": "25c4078720b95a579ea09113244451d52a020a3bac2a623bf79e763c34d45881"
+  },
+  {
+    "parent": "math-02-000202",
+    "id": "math-02-000202@assistant-0006",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000902__math-02-000202_assistant-0006.npy",
+    "sha256": "bdbaa7cde01c8a8e07dd9d1e4ae26ec46449266b38559a7d67aa6b2ae6a9f5e8"
+  },
+  {
+    "parent": "chat-06-000013",
+    "id": "chat-06-000013@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001763__chat-06-000013_assistant-0002.npy",
+    "sha256": "6bbb936b86c54ab7a5ba06bff6cda658303afa4c1b29c06d91c554f83e48e175"
+  },
+  {
+    "parent": "math-02-000011",
+    "id": "math-02-000011@assistant-0016",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000711__math-02-000011_assistant-0016.npy",
+    "sha256": "37905dbbf234ba70a187a9b41e43b81531727375d12016eee414228d6b89b95b"
+  },
+  {
+    "parent": "coding_swe-09-000340",
+    "id": "coding_swe-09-000340@assistant-0114",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003340__coding_swe-09-000340_assistant-0114.npy",
+    "sha256": "9272b1410e191bd61184693bde97d512df97a53561b4d087b458aa7ddc0ba646"
+  },
+  {
+    "parent": "agent-08-000090",
+    "id": "agent-08-000090@assistant-0012",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002590__agent-08-000090_assistant-0012.npy",
+    "sha256": "4e41536f8ad757116f1e15b49b99ae0515de7532ab1bdd6cb752015237aacd18"
+  },
+  {
+    "parent": "agent-07-000090",
+    "id": "agent-07-000090@assistant-0004",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002090__agent-07-000090_assistant-0004.npy",
+    "sha256": "4c23c327c63337fb1faf1d3e06c15e1602aedd199813be58ceeb783a41f7de5b"
+  },
+  {
+    "parent": "coding_swe-10-000296",
+    "id": "coding_swe-10-000296@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003796__coding_swe-10-000296_assistant-0002.npy",
+    "sha256": "282c14bb3af5b15c9cb0e6adbefb13f2499d72d4ec6e0352909366387836f49d"
+  },
+  {
+    "parent": "agent-08-000336",
+    "id": "agent-08-000336@assistant-0016",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002836__agent-08-000336_assistant-0016.npy",
+    "sha256": "50f82bc81532462e8aa77ccb4dece44208297c0c7c3db433feeb047159943528"
+  },
+  {
+    "parent": "coding_swe-10-000110",
+    "id": "coding_swe-10-000110@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003610__coding_swe-10-000110_assistant-0002.npy",
+    "sha256": "16e0ba06c3a99746364b44ebffd7d5e10acf5830635400056e5a18c1811d3ef8"
+  },
+  {
+    "parent": "chat-03-000239",
+    "id": "chat-03-000239@assistant-0004",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001239__chat-03-000239_assistant-0004.npy",
+    "sha256": "a51a227ba30d4aa75ea3e54ccef3f151cdf119a25bd40d9183d5309e63562929"
+  },
+  {
+    "parent": "math-02-000067",
+    "id": "math-02-000067@assistant-0020",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000767__math-02-000067_assistant-0020.npy",
+    "sha256": "1bb16e5afd8d90f6fa8d652ce2cd0f22d7f27bb1f5eb3d91e23b37f449e832a0"
+  },
+  {
+    "parent": "math-01-000097",
+    "id": "math-01-000097@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000497__math-01-000097_assistant-0002.npy",
+    "sha256": "c10bd2fe8b89f83008502fa587c59ef82d179ba3e82a636d475019dacc580542"
+  },
+  {
+    "parent": "agent-07-000321",
+    "id": "agent-07-000321@assistant-0010",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002321__agent-07-000321_assistant-0010.npy",
+    "sha256": "8850f69900e2a971ee4abcd95733f345aff8ad50b1ba64dd700bb5db5e7c31d0"
+  },
+  {
+    "parent": "math-01-000116",
+    "id": "math-01-000116@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000516__math-01-000116_assistant-0002.npy",
+    "sha256": "d655072d4c2bf6b2d21899b047e4426f252831a23d8ffcab294a092243d94877"
+  },
+  {
+    "parent": "agent-07-000368",
+    "id": "agent-07-000368@assistant-0008",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002368__agent-07-000368_assistant-0008.npy",
+    "sha256": "1a957a3f21ff8ee83403592292f10c35516f54b61e94fd2be037eeb35dc69b15"
+  },
+  {
+    "parent": "chat-04-000181",
+    "id": "chat-04-000181@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001431__chat-04-000181_assistant-0002.npy",
+    "sha256": "4336402cdd7f9a4faf95dff4315b9d148f58050624252ba285113be51a4595bf"
+  },
+  {
+    "parent": "agent-07-000313",
+    "id": "agent-07-000313@assistant-0022",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002313__agent-07-000313_assistant-0022.npy",
+    "sha256": "a0d0684fd8ad644d877792a1cb549f82817b4113a501759c83a717a61f3b07df"
+  },
+  {
+    "parent": "coding_swe-10-000454",
+    "id": "coding_swe-10-000454@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003954__coding_swe-10-000454_assistant-0002.npy",
+    "sha256": "572d24be13e6b1710841b22503fdb51ca4f02378b6a1f94b37522691bdb189d5"
+  },
+  {
+    "parent": "chat-03-000021",
+    "id": "chat-03-000021@assistant-0004",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001021__chat-03-000021_assistant-0004.npy",
+    "sha256": "15d5feaa77beb0fccfe62e0ed13d7807af03339e93f4a34f5e8caf1cdab65e6a"
+  },
+  {
+    "parent": "coding_swe-09-000175",
+    "id": "coding_swe-09-000175@assistant-0088",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003175__coding_swe-09-000175_assistant-0088.npy",
+    "sha256": "b748e76cf03e57b408028b718336fda66490d74726f30ed74fe08806d836bcf9"
+  },
+  {
+    "parent": "chat-06-000052",
+    "id": "chat-06-000052@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001802__chat-06-000052_assistant-0002.npy",
+    "sha256": "ce97c12eb56809d2707e571101ecc0ff5e7c9e7fc25768dceccb68c41e6322b6"
+  },
+  {
+    "parent": "coding_swe-10-000079",
+    "id": "coding_swe-10-000079@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003579__coding_swe-10-000079_assistant-0002.npy",
+    "sha256": "2b1b6f7e73e922d9baa7d5f5c2f9428f688520953676bf5f691abbc60ec45fdd"
+  },
+  {
+    "parent": "coding_swe-09-000096",
+    "id": "coding_swe-09-000096@assistant-0072",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003096__coding_swe-09-000096_assistant-0072.npy",
+    "sha256": "eb4a6222736169031b3c6ddfaa24b0b55d0fa19202e566b74e98c25e53735b86"
+  },
+  {
+    "parent": "coding_swe-10-000007",
+    "id": "coding_swe-10-000007@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003507__coding_swe-10-000007_assistant-0002.npy",
+    "sha256": "9aa164f24a1714a5b37eb9567a3b6237b27a6d31555ddb14e6130300074aac8e"
+  },
+  {
+    "parent": "chat-03-000047",
+    "id": "chat-03-000047@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001047__chat-03-000047_assistant-0002.npy",
+    "sha256": "7abd11e7858c40ebf4254f3e0d1f05b435621f770772a48e68532bde096c0067"
+  },
+  {
+    "parent": "math-01-000299",
+    "id": "math-01-000299@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000699__math-01-000299_assistant-0002.npy",
+    "sha256": "e31128c70145b44e76220a63ec94a9df7838d0b9b718df87600744ecc1734ef1"
+  },
+  {
+    "parent": "agent-07-000069",
+    "id": "agent-07-000069@assistant-0008",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002069__agent-07-000069_assistant-0008.npy",
+    "sha256": "c3364911b4541f09997567eed5af4c79a61d2a19124d982bdec0f6a2bf98f273"
+  },
+  {
+    "parent": "chat-06-000228",
+    "id": "chat-06-000228@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001978__chat-06-000228_assistant-0002.npy",
+    "sha256": "3d39e11836b479a04bd1f92bd56c3239a461ab0a9c79c32e514c70fc7e23288a"
+  },
+  {
+    "parent": "math-02-000170",
+    "id": "math-02-000170@assistant-0010",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000870__math-02-000170_assistant-0010.npy",
+    "sha256": "176c83bf7fa58ef2727b8b15f62c0d9ba3a805dbecc94998d8f01b45ff6e8220"
+  },
+  {
+    "parent": "math-00-000147",
+    "id": "math-00-000147@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000147__math-00-000147_assistant-0002.npy",
+    "sha256": "dc2d67e6ef5d4ea037496cee92ba04b74dd8619a13b1eef5744583c5d1bba6c7"
+  },
+  {
+    "parent": "math-00-000278",
+    "id": "math-00-000278@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000278__math-00-000278_assistant-0002.npy",
+    "sha256": "73f6af39db4bcab38724e0dcbf51463d7f2c0aee02631e11f0d7710fba679625"
+  },
+  {
+    "parent": "coding_swe-10-000339",
+    "id": "coding_swe-10-000339@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003839__coding_swe-10-000339_assistant-0002.npy",
+    "sha256": "90ae3791d1e4600a426f3a522226e094311eee6cfa3aa8597bedc1c4fedb9583"
+  },
+  {
+    "parent": "agent-07-000399",
+    "id": "agent-07-000399@assistant-0014",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002399__agent-07-000399_assistant-0014.npy",
+    "sha256": "e7c5eaa6c51958bd995453a8d181f93fc00d4f0483c93ba6a1e2470144394be0"
+  },
+  {
+    "parent": "math-00-000262",
+    "id": "math-00-000262@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000262__math-00-000262_assistant-0002.npy",
+    "sha256": "17cc437261cd751c8b624970239d43bfd47aaa2739e445c0061612605c611342"
+  },
+  {
+    "parent": "chat-03-000173",
+    "id": "chat-03-000173@assistant-0004",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001173__chat-03-000173_assistant-0004.npy",
+    "sha256": "40e797a6aa6a346bc9f55f9f24dd6a35cb3d105c8018768b1c51ee83282922fe"
+  },
+  {
+    "parent": "agent-07-000194",
+    "id": "agent-07-000194@assistant-0010",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002194__agent-07-000194_assistant-0010.npy",
+    "sha256": "aa37fb06f35d2d34c68bb04a4a4f5036b01b3a2ca6af8920dcb103096a9ee6ce"
+  },
+  {
+    "parent": "math-02-000145",
+    "id": "math-02-000145@assistant-0004",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000845__math-02-000145_assistant-0004.npy",
+    "sha256": "8f938ced6f935492ea5c9c5338cb000d990063085d2cefdb3c91b58686666f12"
+  },
+  {
+    "parent": "agent-08-000016",
+    "id": "agent-08-000016@assistant-0024",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002516__agent-08-000016_assistant-0024.npy",
+    "sha256": "0563860d9bda24ede1c54928d9c3053529cf0700289cf94f165323af8067994a"
+  },
+  {
+    "parent": "chat-04-000206",
+    "id": "chat-04-000206@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001456__chat-04-000206_assistant-0002.npy",
+    "sha256": "15e05bc65ad043409031298c600da3a1dca6befb82d39902b0729e922aa484d6"
+  },
+  {
+    "parent": "coding_swe-09-000222",
+    "id": "coding_swe-09-000222@assistant-0128",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003222__coding_swe-09-000222_assistant-0128.npy",
+    "sha256": "043171cb85e25abb557de18997340c9f6d2ba4806dbb2096ab5c638a1ef18105"
+  },
+  {
+    "parent": "chat-05-000001",
+    "id": "chat-05-000001@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001501__chat-05-000001_assistant-0002.npy",
+    "sha256": "a12724ab645ecfa5cdd74603a287c88fe41dccdb6ca0aa15be17eb34d920f3be"
+  },
+  {
+    "parent": "chat-06-000240",
+    "id": "chat-06-000240@assistant-0006",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001990__chat-06-000240_assistant-0006.npy",
+    "sha256": "5cfeb95a2648c83e5ff94d4f5b5ee00b2f4db8cb5b51bd4a60dbf3ce044932d7"
+  },
+  {
+    "parent": "chat-05-000100",
+    "id": "chat-05-000100@assistant-0004",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001600__chat-05-000100_assistant-0004.npy",
+    "sha256": "bd55ef23d390becce259d7a6960d8cf9ce969e0b025554d929fb447d08ff0707"
+  },
+  {
+    "parent": "coding_swe-10-000084",
+    "id": "coding_swe-10-000084@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003584__coding_swe-10-000084_assistant-0002.npy",
+    "sha256": "48806789e5c5d9504aa528759d17bed28d4dec751ed01f9b5e22d202e7f3cc51"
+  },
+  {
+    "parent": "coding_swe-09-000059",
+    "id": "coding_swe-09-000059@assistant-0108",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003059__coding_swe-09-000059_assistant-0108.npy",
+    "sha256": "65e3791e39a273f4b1def54ad10fce159c78196f6bf32836d8bf9ddded432d7d"
+  },
+  {
+    "parent": "math-00-000219",
+    "id": "math-00-000219@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000219__math-00-000219_assistant-0002.npy",
+    "sha256": "a6bac871c01ce71709a8ce5cc833848792178b29d79e5ef21bc025e404bffdf3"
+  },
+  {
+    "parent": "coding_swe-10-000365",
+    "id": "coding_swe-10-000365@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003865__coding_swe-10-000365_assistant-0002.npy",
+    "sha256": "84365bb73c81ca24040ef9d907daf9813faefaadc8ee52208eaf095e78346661"
+  },
+  {
+    "parent": "agent-07-000031",
+    "id": "agent-07-000031@assistant-0012",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002031__agent-07-000031_assistant-0012.npy",
+    "sha256": "aecf43f520a796e8a62c1a6b4814b2578741026fcf18c2840355e728047b65e6"
+  },
+  {
+    "parent": "math-02-000209",
+    "id": "math-02-000209@assistant-0006",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000909__math-02-000209_assistant-0006.npy",
+    "sha256": "7c50e3002230c78da5b842387591a7becf8df621b834ceba94866750165b2bb8"
+  },
+  {
+    "parent": "math-01-000255",
+    "id": "math-01-000255@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000655__math-01-000255_assistant-0002.npy",
+    "sha256": "269e8de5450a9d869e62afb74066226c1d00aa98b3e95a0e5e685533b98955a1"
+  },
+  {
+    "parent": "chat-04-000142",
+    "id": "chat-04-000142@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001392__chat-04-000142_assistant-0002.npy",
+    "sha256": "6176f1391133f3b3997c808b01ca6f44005191731b95f98e88281ba7a8ddcb92"
+  },
+  {
+    "parent": "agent-08-000283",
+    "id": "agent-08-000283@assistant-0008",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002783__agent-08-000283_assistant-0008.npy",
+    "sha256": "78df632e1b7c9695c68a094f72957e31247d95eb6ad677d69c0936bea2016764"
+  },
+  {
+    "parent": "agent-07-000412",
+    "id": "agent-07-000412@assistant-0010",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002412__agent-07-000412_assistant-0010.npy",
+    "sha256": "e14ea3f0e7ae9dcc413a61c7fd85f5dec8d93c9063a2e6327a79955f5f577128"
+  },
+  {
+    "parent": "math-02-000049",
+    "id": "math-02-000049@assistant-0012",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000749__math-02-000049_assistant-0012.npy",
+    "sha256": "60191468001d660bae59abcf14512050ba3b41e77e277d359b3b3125451c2918"
+  },
+  {
+    "parent": "math-00-000308",
+    "id": "math-00-000308@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000308__math-00-000308_assistant-0002.npy",
+    "sha256": "a42e4d9ce8420a6e5fd9e27b7a4c6ebf6fed504c4f2b6e646cb3953b0f153d2a"
+  },
+  {
+    "parent": "math-02-000213",
+    "id": "math-02-000213@assistant-0034",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000913__math-02-000213_assistant-0034.npy",
+    "sha256": "0dcc70e13615161265fba0d7e70b751bb6d12f8a73ba4e36f522828a409cacab"
+  },
+  {
+    "parent": "agent-08-000237",
+    "id": "agent-08-000237@assistant-0038",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002737__agent-08-000237_assistant-0038.npy",
+    "sha256": "982e94101d32229b55688eff70e9488dfd32fa9a616761f657d51122fb0cf064"
+  },
+  {
+    "parent": "chat-03-000165",
+    "id": "chat-03-000165@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001165__chat-03-000165_assistant-0002.npy",
+    "sha256": "0ee998a2bb05e0cf311991d7752ecbbe138366e37e48cfc146956b066af35e72"
+  },
+  {
+    "parent": "math-00-000234",
+    "id": "math-00-000234@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000234__math-00-000234_assistant-0002.npy",
+    "sha256": "08978c06b043bc383767626b157e126556850ac81769073d6b4658860a014ae0"
+  },
+  {
+    "parent": "chat-05-000073",
+    "id": "chat-05-000073@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001573__chat-05-000073_assistant-0002.npy",
+    "sha256": "6e547bf5b25d7dda9b7a63ef4593c2d3c617f3a087c3d641b43e0d4fc353c61d"
+  },
+  {
+    "parent": "coding_swe-10-000220",
+    "id": "coding_swe-10-000220@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003720__coding_swe-10-000220_assistant-0002.npy",
+    "sha256": "13a1749e03e053a152ebf285e2cb5e078c8df985829e97be202081a8e6bcde7e"
+  },
+  {
+    "parent": "coding_swe-09-000020",
+    "id": "coding_swe-09-000020@assistant-0076",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003020__coding_swe-09-000020_assistant-0076.npy",
+    "sha256": "5672a91775037287694222fdc9aeef357a0343b478449f61ad0590aa1475c422"
+  },
+  {
+    "parent": "coding_swe-09-000154",
+    "id": "coding_swe-09-000154@assistant-0130",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003154__coding_swe-09-000154_assistant-0130.npy",
+    "sha256": "4f33d70d986e7d3072c1d69aceb554d3e9b45820490cda39fcb7b9dad40e46b0"
+  },
+  {
+    "parent": "chat-05-000045",
+    "id": "chat-05-000045@assistant-0004",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001545__chat-05-000045_assistant-0004.npy",
+    "sha256": "ff5799208d789d15cf8815b6ae1d7ef293f024b421a758eea5fe302141d4a5b0"
+  },
+  {
+    "parent": "chat-03-000151",
+    "id": "chat-03-000151@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001151__chat-03-000151_assistant-0002.npy",
+    "sha256": "c01fa5a8a8c9fefb5f4dcc939da1b8cc3b11257a8f755a5a668e18acd8768746"
+  },
+  {
+    "parent": "agent-08-000345",
+    "id": "agent-08-000345@assistant-0020",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002845__agent-08-000345_assistant-0020.npy",
+    "sha256": "c1aba055148975d6cd6fa43f179ef2fa461c4d643efb8ec31e04460b524bcdae"
+  },
+  {
+    "parent": "coding_swe-09-000033",
+    "id": "coding_swe-09-000033@assistant-0124",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003033__coding_swe-09-000033_assistant-0124.npy",
+    "sha256": "82ff2da814699197cc96b58da6ac1735f17efd97abfc8a940eab15deb17a35dd"
+  },
+  {
+    "parent": "agent-07-000188",
+    "id": "agent-07-000188@assistant-0004",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002188__agent-07-000188_assistant-0004.npy",
+    "sha256": "cce017a84550040a77e4fc722821824d47ae8c2f66ad5075d17abe7be3309740"
+  },
+  {
+    "parent": "chat-05-000068",
+    "id": "chat-05-000068@assistant-0018",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001568__chat-05-000068_assistant-0018.npy",
+    "sha256": "2f46b685cb723b5477a6eef10f89696920a4493e93174debd65a5059bbf38835"
+  },
+  {
+    "parent": "chat-04-000068",
+    "id": "chat-04-000068@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001318__chat-04-000068_assistant-0002.npy",
+    "sha256": "6a4131be1ae2e5556c3b23cc53dbd185f4ef0398a95566fb0e4da529aa399794"
+  },
+  {
+    "parent": "chat-04-000156",
+    "id": "chat-04-000156@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001406__chat-04-000156_assistant-0002.npy",
+    "sha256": "525ffb8fb07c49f0cf8a43f31a6744136c986a0c10ccf8d54abf565ff9f713eb"
+  },
+  {
+    "parent": "agent-08-000043",
+    "id": "agent-08-000043@assistant-0004",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002543__agent-08-000043_assistant-0004.npy",
+    "sha256": "2fb74fa49ea28a67a2508317c71e8d8e16eeecd7e8601e5db31f75baabb06f55"
+  },
+  {
+    "parent": "coding_swe-09-000136",
+    "id": "coding_swe-09-000136@assistant-0128",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003136__coding_swe-09-000136_assistant-0128.npy",
+    "sha256": "dbfd43d762ddd5d79b1103d05ef91ec20b38e060dc0893e352cd3cd6c541b137"
+  },
+  {
+    "parent": "coding_swe-10-000242",
+    "id": "coding_swe-10-000242@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003742__coding_swe-10-000242_assistant-0002.npy",
+    "sha256": "95dc58409c78baa2d974bf6ebed5697d22633412ca36cdc85657972af2590f23"
+  },
+  {
+    "parent": "math-02-000025",
+    "id": "math-02-000025@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000725__math-02-000025_assistant-0002.npy",
+    "sha256": "dc136de9d90d9cd503433ef87b27e4df211c38a85c97361b31f71c8d3cd25162"
+  },
+  {
+    "parent": "agent-08-000479",
+    "id": "agent-08-000479@assistant-0020",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002979__agent-08-000479_assistant-0020.npy",
+    "sha256": "19474f929a864c24b2c582a076314dac6fdc88a8fbce36170bdf8fa38567a671"
+  },
+  {
+    "parent": "math-00-000281",
+    "id": "math-00-000281@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000281__math-00-000281_assistant-0002.npy",
+    "sha256": "0f90ca9fb2d8da609132666aa9dbefd728764ee602c8d6858d2a89853df16160"
+  },
+  {
+    "parent": "chat-06-000047",
+    "id": "chat-06-000047@assistant-0006",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001797__chat-06-000047_assistant-0006.npy",
+    "sha256": "c0e656f34786dd41555c3837918aefeb12711eab7564aca554772778160252ef"
+  },
+  {
+    "parent": "math-02-000004",
+    "id": "math-02-000004@assistant-0024",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000704__math-02-000004_assistant-0024.npy",
+    "sha256": "a214fcbd54395ea50e19ae78eb47f21f78675ff26a7a8a9e4fc518b2f591da80"
+  },
+  {
+    "parent": "math-00-000335",
+    "id": "math-00-000335@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000335__math-00-000335_assistant-0002.npy",
+    "sha256": "08f5d25325351e6062150ec7c754e7b157a5aa66119ce30983f8ad05af7ad7ec"
+  },
+  {
+    "parent": "coding_swe-09-000464",
+    "id": "coding_swe-09-000464@assistant-0080",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003464__coding_swe-09-000464_assistant-0080.npy",
+    "sha256": "a7bb58e28aff12995a95fba78b4c339317025f26d741d9de0bbae45e84330626"
+  },
+  {
+    "parent": "agent-08-000398",
+    "id": "agent-08-000398@assistant-0014",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002898__agent-08-000398_assistant-0014.npy",
+    "sha256": "fa4a6ea8d05bd58f6e22559623317982b371ea1e9682b1e2aca31f49a05dc47e"
+  },
+  {
+    "parent": "math-00-000005",
+    "id": "math-00-000005@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000005__math-00-000005_assistant-0002.npy",
+    "sha256": "b7abf61eb2cb8bccb7d170284df3e336e4996f37ef47d3c4586ac09f52faa986"
+  },
+  {
+    "parent": "math-00-000176",
+    "id": "math-00-000176@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000176__math-00-000176_assistant-0002.npy",
+    "sha256": "0605caf3bbb37736bd9ea5ac0a1ca2924d1e29c1f5855b9e7519a38669ea479b"
+  },
+  {
+    "parent": "coding_swe-10-000045",
+    "id": "coding_swe-10-000045@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003545__coding_swe-10-000045_assistant-0002.npy",
+    "sha256": "407bf020ad52eeee0466472ff87201e27546f3cc662c1df70cf8b9e016156480"
+  },
+  {
+    "parent": "chat-04-000029",
+    "id": "chat-04-000029@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001279__chat-04-000029_assistant-0002.npy",
+    "sha256": "3223c543e0feb72b470afebd7cb0ef9da4601cab3c6a79141a1d4bdfb42a0e1e"
+  },
+  {
+    "parent": "coding_swe-10-000222",
+    "id": "coding_swe-10-000222@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003722__coding_swe-10-000222_assistant-0002.npy",
+    "sha256": "761715fa25b8026e3344e1c03cc90d52b31a9882292ef00e310c6829ba661f42"
+  },
+  {
+    "parent": "coding_swe-10-000330",
+    "id": "coding_swe-10-000330@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003830__coding_swe-10-000330_assistant-0002.npy",
+    "sha256": "f5fac5bd8a5c64a9eee900b7fd3dfea1fc6955bc73d9c0c32fcc4429be61e6ce"
+  },
+  {
+    "parent": "agent-07-000094",
+    "id": "agent-07-000094@assistant-0002",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002094__agent-07-000094_assistant-0002.npy",
+    "sha256": "ec7ef51fc87e9b2df9d5aae0b99bcf90b8c62add2713e348a2b54fc46a8fc07f"
+  },
+  {
+    "parent": "coding_swe-10-000055",
+    "id": "coding_swe-10-000055@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003555__coding_swe-10-000055_assistant-0002.npy",
+    "sha256": "3be14cb1e3dcd2a0141371f60a0ff96748df96b856d6ab9b14f4f16ef8925365"
+  },
+  {
+    "parent": "coding_swe-10-000425",
+    "id": "coding_swe-10-000425@assistant-0002",
+    "family": "coding_swe",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/003925__coding_swe-10-000425_assistant-0002.npy",
+    "sha256": "ac87ad51f0a2061649e116988138e34601e22ea7d886b37d156a4b813234f4b2"
+  },
+  {
+    "parent": "chat-04-000214",
+    "id": "chat-04-000214@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001464__chat-04-000214_assistant-0002.npy",
+    "sha256": "e822f3ba81d7959dbfd28b2e6fc3db51b4a16587840a0f7dcd50eaac9773a964"
+  },
+  {
+    "parent": "agent-07-000350",
+    "id": "agent-07-000350@assistant-0004",
+    "family": "agent",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/002350__agent-07-000350_assistant-0004.npy",
+    "sha256": "ee1530fea73912e39e9508e5efe1924f4cccb8bfaaaa38462515945ebce05b81"
+  },
+  {
+    "parent": "chat-03-000193",
+    "id": "chat-03-000193@assistant-0002",
+    "family": "chat",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/001193__chat-03-000193_assistant-0002.npy",
+    "sha256": "3faf92853b4c49b96d6016825070f28d61045c4e6409082cec536ad82a5015ac"
+  },
+  {
+    "parent": "math-00-000158",
+    "id": "math-00-000158@assistant-0002",
+    "family": "math",
+    "path": "cascade_balanced_4k/router_results_uint8/routes/000158__math-00-000158_assistant-0002.npy",
+    "sha256": "05dd4dddc9c79a9f97888cc3cdb89ed44dc8f9480cd8d240805c671001bd7f2b"
+  }
+]
