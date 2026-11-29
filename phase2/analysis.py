@@ -64,6 +64,8 @@ def score(row,model,h):
                 regret_base=regret(f0),regret_aug=regret(f1),regret_always_MF=regret(-1),
                 regret_always_MM=regret(1),sym_mae=abs(feat["redraw"]-ysym),
                 flat_sym_mae=abs(feat["flat"]-ysym),fit_sym_mae=abs(feat["fit"]-ysym))
+    values["sym_minus_flat_mae"]=values["sym_mae"]-values["flat_sym_mae"]
+    values["sym_minus_fit_mae"]=values["sym_mae"]-values["fit_sym_mae"]
     if h==64:
         values["traded"]=float(np.mean([v["delta"] for v in row["trades"]]))
         values["trade_shift"]=values["traded"]-y
