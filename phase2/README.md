@@ -51,6 +51,8 @@ uv sync --frozen
 
 Use an unused output directory. The command repeats planning on the development and held-out inputs, refits the frozen models, recomputes exact and simulation-based controls, independently verifies slots and intervals, and compares the regenerated evidence, figures and PDF to the reference bytes. Exact bytes are checked on the locked reference platform. To typeset the existing results alone, use `python3 -m phase2.build`. From a clean checkout, the main repeat uses the tracked inputs and runs offline after dependencies are installed.
 
+The release file lists can be checked at the repository root with `sha256sum --quiet -c results/SHA256SUMS` and `sha256sum --quiet -c phase2/SHA256SUMS`.
+
 ### Optional upstream input reconstruction
 
 The recorded-route input archives were reconstructed from 320 individually hashed DeepSeek request arrays and one SHA-256-verified Sage recording. Rebuilding these aggregates from source also needs PyArrow 23.0.1 to read the Sage Parquet. The fetch list contains only missing or corrupt source files.
