@@ -8,6 +8,8 @@ The new comparison reuses the inspected Phase II cohorts. Its design was fixed a
 
 The revised manuscript contains six letter-size pages, embedded Type 1 fonts and selectable text. Figure 1 illustrates the future-side control on page 4 and Table 2 compares the two interventions on page 5. The build log contains no missing characters, overfull boxes or unresolved references. Revised PDF SHA-256 is `032cdd0f5871846a8b2c3173f34fed6bef00e68b7d512da0950acc9b687a15d4`.
 
+A clean checkout of `3bab069` installed all 11 locked Python packages offline into a fresh environment. The documented `phase2.reproduce` command regenerated the complete study from tracked counts. It matched the six compressed record archives, eight scoring tables, discovery outputs, regression parameters, both vector figures and the final PDF byte for byte. This includes all 158,208 natural-future step scores for the 2,472 traded-history plans. Both the retained seven-page course PDF and its original release manifest also passed their existing checksum checks.
+
 ## Pre-revision record
 
 | Item | Evidence |
