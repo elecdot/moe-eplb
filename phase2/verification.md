@@ -1,6 +1,14 @@
 # Second-stage verification and review
 
-29 November 2026. The Phase II research draft is separate from the seven-page course reference at commit `90f6308`. This draft uses a neutral byline. It has undergone internal AI methods and editorial review. No editorial verdict here represents a decision by an external workshop.
+29 November 2026. The Phase II research draft is separate from the seven-page course reference at commit `90f6308`. The internal AI methods and editorial reviews below refer to the pre-revision PDF archived at `9d51e9d`. The manuscript uses a neutral byline.
+
+## Historical intervention revision
+
+The new comparison reuses the inspected Phase II cohorts. Its design was fixed at `0c261c2` and the planner runner at `fd405b1`. The two original arms matched their archived physical slots and every natural step score at all 618 decisions. The independent numerical audit reconstructed every exchanged history from its saved bit mask and checked the original random stream, exact row and column histograms, and fixed high-count cells. Repacking the ordered copies reproduced 2,472 traded plans. Direct slot-by-slot load evaluation, discrete pair counting, all 24 rank relabelings and batch-paired percentile resampling reproduced the reported readout. [Protocol](history-control-protocol.md) · [Results and raw-record format](history-control-results.md) · [Audit code](check_history_control.py)
+
+The revised manuscript contains six letter-size pages, embedded Type 1 fonts and selectable text. Figure 1 illustrates the future-side control on page 4 and Table 2 compares the two interventions on page 5. The build log contains no missing characters, overfull boxes or unresolved references. Revised PDF SHA-256 is `4507923764a1491587b2a05319b9222c0cb323bf35e6ee3cf49e766b618b62de`.
+
+## Pre-revision record
 
 | Item | Evidence |
 | --- | --- |
@@ -11,6 +19,6 @@
 | Numerical audit | Direct physical-slot summation checked the four baseline features and every natural step score for 180 development, 576 DeepSeek and 42 Sage decisions. The audit independently reconstructed the ridge predictions and primary bootstrap intervals. The methods reviewer also refitted the 512-draw sensitivity and verified the stress baselines, the fair-branch bounds and the choice reversals. |
 | Revisions | The first review distinguished prediction of a gap from choice of its winning layout. The revision gives a two-branch regret expression, the actual 768/2,304 and 46/168 strict reversals, and an illustrative pair. It clarifies that overlap-order comparisons require common replication, connects the exact information gap to full per-expert histograms, separates the designed and natural populations, and adds an explicitly post-hoc zero baseline and simulation-precision check. The figure has common axes across models. |
 | Full independent rebuild | A clean local clone of `375e3c4` installed the 11 locked dependencies into a new Python 3.12 virtual environment from the offline cache. The documented `phase2.reproduce` command ran to completion in a fresh directory. All discovery records, solver rows, fitted coefficients, four compressed decision/permutation archives, five analyses in the tables directory, two vector figures and the final PDF matched the published bytes. The original 320-request selection and both input count archives also matched separate reconstructions from producer files. A preliminary checkout run was interrupted during replay and was restarted in a new output directory. |
-| PDF | The six-page PDF uses the official MLSys style bundled with the reference project. The released draft has SHA-256 `4f1b000813a8459248c3dd5c420718292c62ea2b90d0abe45738a0e5785511bc`. Original course PDF SHA-256 is `dfdebcb841f1d295f6e0f78eeea6994ee6b26c573a02972781a324a98f1166c3`. |
+| PDF at `9d51e9d` | The six-page PDF uses the official MLSys style bundled with the reference project. The reviewed baseline has SHA-256 `4f1b000813a8459248c3dd5c420718292c62ea2b90d0abe45738a0e5785511bc`. Original course PDF SHA-256 is `dfdebcb841f1d295f6e0f78eeea6994ee6b26c573a02972781a324a98f1166c3`. |
 
 [Workshop draft](manuscript.pdf) · [Internal methods review](review-methods.md) · [Independent editorial review](review-editor.md) · [Rebuild instructions](README.md)

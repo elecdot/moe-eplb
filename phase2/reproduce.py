@@ -44,9 +44,12 @@ def rebuild(out):
     same(params,HERE/"parameters.json")
     for ds in ("deepseek","sage"):
         execute("phase2.forward",ds,raw/(ds+".jsonl.gz"))
+        execute("phase2.history_control","run",ds,raw/("history-"+ds+".jsonl.gz"),"--anchors",raw)
     execute("phase2.analysis","score",params,tables,raw/"deepseek.jsonl.gz",raw/"sage.jsonl.gz")
     execute("phase2.precision",raw,raw/"precision.jsonl.gz",tables)
     execute("phase2.check_forward",raw,tables)
+    execute("phase2.history_control","summarize",raw,tables)
+    execute("phase2.check_history_control",raw,tables)
     directory_equal(raw,HERE/"records")
     directory_equal(tables,HERE/"tables")
     execute("phase2.build","--tables",tables,"--discovery",discovery,"--output",out/"manuscript.pdf",

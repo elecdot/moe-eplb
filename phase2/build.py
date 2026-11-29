@@ -41,6 +41,7 @@ def results_table(file, lines):
 
 def tables(tdir,discovery,work):
     summary=rows(tdir/"confirmation.csv")
+    history=rows(tdir/"history-summary.csv")
     cross=rows(discovery/"effects.csv")
     lines=[]
     for cond in ("retained","redrawn"):
@@ -60,8 +61,10 @@ def tables(tdir,discovery,work):
                                interval(get("mse_change",h),1e4,3),
                                *[fmt(100*float(get(k,h)["estimate"]),1) for k in
                                  ("accuracy_base","accuracy_aug","accuracy_always_MF")]])
-        primary.append([name,str(get("natural")["n"]),est("MM"),est("MF"),
-                        interval(get("natural")),interval(get("trade_shift")),est("moved_fraction")])
+        traded=one(history,dataset=ds,metric="traded_B")
+        history_effect=one(history,dataset=ds,metric="traded_minus_original")
+        primary.append([name,str(get("natural")["n"]),est("MM"),est("MF"),fmt(traded["estimate"]),
+                        interval(history_effect),interval(get("trade_shift"))])
         stress.append([name,est("past_redraw"),est("redraw"),est("sym_mae"),est("flat_sym_mae"),est("fit_sym_mae")])
     results_table(work/"natural.tex",primary)
     results_table(work/"forecast.tex",prediction)
