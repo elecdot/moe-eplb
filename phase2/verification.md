@@ -6,7 +6,7 @@
 
 The new comparison reuses the inspected Phase II cohorts. Its design was fixed at `0c261c2` and the planner runner at `fd405b1`. The two original arms matched their archived physical slots and every natural step score at all 618 decisions. The independent numerical audit reconstructed every exchanged history from its saved bit mask and checked the original random stream, exact row and column histograms, and fixed high-count cells. Repacking the ordered copies reproduced 2,472 traded plans. Direct slot-by-slot load evaluation, discrete pair counting, all 24 rank relabelings and batch-paired percentile resampling reproduced the reported readout. [Protocol](history-control-protocol.md) · [Results and raw-record format](history-control-results.md) · [Audit code](check_history_control.py)
 
-The revised manuscript contains six letter-size pages, embedded Type 1 fonts and selectable text. Figure 1 illustrates the future-side control on page 4 and Table 2 compares the two interventions on page 5. The build log contains no missing characters, overfull boxes or unresolved references. Revised PDF SHA-256 is `4507923764a1491587b2a05319b9222c0cb323bf35e6ee3cf49e766b618b62de`.
+The revised manuscript contains six letter-size pages, embedded Type 1 fonts and selectable text. Figure 1 illustrates the future-side control on page 4 and Table 2 compares the two interventions on page 5. The build log contains no missing characters, overfull boxes or unresolved references. Revised PDF SHA-256 is `032cdd0f5871846a8b2c3173f34fed6bef00e68b7d512da0950acc9b687a15d4`.
 
 ## Pre-revision record
 
