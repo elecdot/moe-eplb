@@ -1,0 +1,11 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.2.6",
+  "torch": "2.6.0+cpu",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+  "cpu": "13th Gen Intel(R) Core(TM) i9-13900H",
+  "threads": 1,
+  "interop_threads": 1,
+  "deterministic": true,
+  "git_head": "7dda80ca54fbf4002a63b713309134514b33c82a"
+}

@@ -1,0 +1,204 @@
+\documentclass{article}
+\pdftrailerid{}
+\usepackage{microtype,graphicx,booktabs,amsmath,amssymb}
+\usepackage{xurl}
+\usepackage[hidelinks,hyperfootnotes=false]{hyperref}
+\newcommand{\theHalgorithm}{\arabic{algorithm}}
+\usepackage[accepted]{mlsys2026}
+\hypersetup{pdftitle={Stepwise Load History for MoE Expert Placement in DeepInfer},pdfauthor={Codex},pdfsubject={An empirical study of mixture-of-experts inference}}
+\mlsystitlerunning{Stepwise Load History for MoE Expert Placement in DeepInfer}
+\newcommand{\Full}{\textsc{Full}}
+\newcommand{\Mean}{\textsc{Mean}}
+\newcommand{\Frozen}{\textsc{Frozen}}
+\newcommand{\Eplb}{\textsc{Eplb}}
+\begin{document}
+\twocolumn[
+\mlsystitle{Stepwise Load History for MoE Expert Placement in DeepInfer}
+\begin{mlsysauthorlist}
+\mlsysauthor{Codex}{}
+\end{mlsysauthorlist}
+\mlsyskeywords{mixture of experts, expert placement, load balancing, inference, trace replay}
+\vskip 0.21in
+\begin{abstract}
+In mixture-of-experts (MoE) inference, two experts can receive the same average traffic and still overload a device if their peaks coincide. We give the released DeepInfer planner either the individual load vectors, which preserve coincident peaks, or repeated copies of their mean. We score both layouts by the modeled load on the busiest device over the same future steps. In a symmetric four-expert example, retaining the steps lowers expected imbalance if the historical hot pairing recurs with probability above one third and raises it below that threshold. Across ten synthetic traces with alternating hotspots, it reduces the busiest device's load divided by mean device load from 1.1711 to 1.0347. On decode routes from 100 recorded requests, aligned into batches of ten, the ratio falls from 1.2149 to 1.2051 across three layers. Holding the mean-based replica allocation fixed preserves most of both reductions, pointing to the choice of which copies share a device as the main source of the gain in these two settings.
+\end{abstract}
+]
+\fancyhead[C]{\small\bfseries Stepwise Load History for MoE Expert Placement in DeepInfer}
+\fancyhead[R]{\small\thepage}
+\begingroup\renewcommand{\thefootnote}{}\footnotetext{Course research manuscript, November 2026. Research, implementation and writing by Codex.}\endgroup
+
+\section{Introduction}
+In a mixture-of-experts layer, a router selects a few feed-forward networks (experts) for each token. An expert-parallel system chooses which devices will hold those experts before the router makes its next selections. A device can balance its average load by hosting two equally popular experts, yet be the busiest device every time those experts peak together. Putting them on different devices helps while that pattern persists. If their partners change just after a placement update, the same choice can work against the planner.
+
+This decision already occurs in deployed systems. DeepSeek-V3 describes assigning redundant copies to heavily used experts and adjusting deployment from observed traffic. DeepSeek's EPLB software accepts one estimated load per expert and returns both the number and location of its copies. DeepInfer's global policy can instead consume a matrix of recent per-step counts. Its packing objective penalizes the busiest device separately on each historical step. The extra input gives the planner evidence about coincident peaks, but the objective is evaluated on steps that have already happened~\citep{deepseek2024v3,deepseek2025eplb,deepseek2026deepinfer}.
+
+Prior work has evaluated anti-correlated placements on held-out batches and compared stepwise grouping to coarser load estimates on future windows, including workload shifts. These comparisons leave a specific attribution question for the released DeepInfer implementation. If the planner, replica budget, update times and future requests are identical, how much of its future balance depends on retaining the individual historical rows? And if the rows help, does the planner need them to decide \emph{how many} copies to make or \emph{where} to put them? \citep{huang2024efficient,pan2026complementarity}
+
+We answer with an input intervention. We run the same code twice, replacing each row with its column means in one run. A four-expert construction gives an exact condition for when learning the previous pairing pays off. Larger matched-marginal workloads hold every expert's empirical distribution fixed while changing its partners. Five seeded workloads then expose the planner to finite-sample noise and abrupt changes. On recorded model routes, giving the historical rows to packing alone reduced the load ratio by 0.0081, compared with 0.0098 for giving them to both allocation and packing. All scores refer to subsequent device work under the stated dispatch model. The study directly measures CPU planning time and keeps it separate from device work.
+
+\section{Model and policies}
+A single MoE layer has $E$ logical experts on $G$ homogeneous devices with $P$ physical slots. A device holds $K=P/G$ copies. Write $m_{ge}$ for the number of copies of expert $e$ on device $g$ and $r_e=\sum_g m_{ge}\geq1$. Every device fills its $K$ slots. The implementations may place two copies of the same expert on a device. Logical routes are fixed. If $x_{te}$ tokens select expert $e$ at step $t$, that expert receives $x_{te}$ assignments. A token selecting $k$ experts contributes $k$ assignments. Under equal sharing across physical copies and unit work per assignment,
+\begin{align}
+ L_{tg} &= \sum_e m_{ge} x_{te}/r_e, &
+ B_t &= \frac{G\max_g L_{tg}}{\sum_e x_{te}}. \label{eq:load}
+\end{align}
+A ratio of 1.20 means the busiest device carries 20\% more work than the mean device on that step. The sum of all device loads equals the total assignments. We average $B_t$ over the positive-load steps of each trajectory, giving each step equal weight. Every evaluated trace has positive load throughout.
+
+\paragraph{The common comparison.}
+At update $t$ the planner sees $X=x_{t-H:t}$, with $t$ excluded. The placement stays fixed over $[t,t+R)$. The first $H$ steps supply the initial history. We evaluate four policies.
+\Frozen{} (S0) uses the EPLB placement from that initial window throughout.
+\Eplb{} (S1) repeats the EPLB call on each window's mean. Its global configuration uses one node and one group. It adds copies greedily to the expert with the largest current mean load per copy, then packs copies in descending load order into capacity-constrained devices.
+\Full{} (S2) passes the entire $H$-row matrix to DeepInfer. Its replica allocator scores a candidate extra copy by summing the resulting largest per-copy expert load over the steps. Having fixed $r_e$, its packer visits copies in descending order of total historical load per copy and chooses the available device that minimizes the running objective
+\begin{equation}
+ J(X,m)=\sum_{t\in X}\max_g\sum_e m_{ge}x_{te}/r_e. \label{eq:pack}
+\end{equation}
+Here $t\in X$ indexes historical rows. Both stages are greedy. \Mean{} (S3) calls the same DeepInfer function with the same tensor shape, repeating the per-expert mean $H$ times. Inputs retain their original count scale because the release contains an expert-ID-dependent additive tie breaker~\citep{deepseek2025eplb,deepseek2026deepinfer}.
+
+Our principal within-planner contrast is $\Delta B=\overline B_{\Full}-\overline B_{\Mean}$. Negative values favor the full history. Mean replacement removes fluctuations in individual experts as well as their joint peaks. Testing the role of partners requires an additional control that preserves the individual distributions. Equation~\ref{eq:pack} uses each row as a joint observation. Permuting all rows together leaves the mathematical objective unchanged. Near-ties can still change the floating-point greedy path. In development, one of 54 joint permutation checks changed the physical mapping, with equal independently recomputed objective values.
+
+\paragraph{Placement change and planning cost.}
+At each replan after initialization we record $C=\frac12\sum_{g,e}|m^{\rm new}_{ge}-m^{\rm old}_{ge}|$ and report $C/P$. This counts slots whose device needs a different resident expert. It ignores slot order within the device. A system that already has a copy of a weight tensor locally can reuse it. To measure planner time we run the pinned CPU functions on the same warmed input, separately timing the upstream call and the call including input adaptation and output checks.
+
+\section{A controlled change of partners}
+\label{sec:mechanism}
+A matched-marginal example in the development run motivated the following enumeration of all labeled transitions. Consider four experts, two devices and one copy per expert. A \emph{hot pairing} splits the four experts into two pairs. The pairs take turns being busy. On each step the two busy experts receive $h$ assignments each, the others $\ell$ each, with $h>\ell\geq0$. There are three distinct pairings of four labeled experts. Each produces the same column means over a balanced window. Likewise, any placement of two experts per device corresponds to one of the three pairings. If its two colocated pairs coincide with the hot pairing, $B=1+\kappa$ where $\kappa=(h-\ell)/(h+\ell)$. In either other placement each device gets one busy and one quiet expert, giving $B=1$.
+
+Draw the historical pairing uniformly. Let the future retain it with probability $q$ or switch to either of the other two with equal probability. A deterministic mean-only planner returns a fixed layout, which collides with the future hot pairing with probability $1/3$. Let $a$ be the fraction of historical pairings for which the full-history planner colocates the historical hot partners. On a retained pairing it collides with probability $a$. On a switch it collides with probability $(1-a)/2$. Subtracting the fixed layout's collision probability gives
+\begin{equation}
+ \begin{aligned}
+ \mathbb{E}[\Delta B] &=
+ \kappa\left(aq+\frac{(1-a)(1-q)}{2}-\frac13\right)\\
+ &=\frac{\kappa(1-3a)(1-3q)}{6}.
+ \end{aligned}\label{eq:cross}
+\end{equation}
+For a planner that avoids historical collisions more often than the fixed layout ($a<1/3$), the sign changes at $q=1/3$. When $a=1/3$, every recurrence probability gives a tie.
+
+For $(h,\ell)=(8,0)$ the released \Full{} packer avoided the historical hot partners for all three histories ($a=0$). For example, take historical hot pairs \{0,2\} and \{1,3\}. \Mean{} places these same pairs together. \Full{} places \{0,1\} on one device and \{2,3\} on the other. When experts 0 and 2 next receive eight tasks each, the device loads are $(16,0)$ for \Mean{} and $(8,8)$ for \Full{}. If 0 and 1 become the hot pair, those two load patterns reverse. We fit each plan on 32 steps and scored each possible subsequent pairing on eight steps. The retained futures repeat the same count vectors at later positions. The nine enumerated transitions reproduce Equation~\ref{eq:cross} exactly. Always retaining the pairing gives $\Delta B=-1/3$. Always switching gives $+1/6$. At $q=1/3$ the next pairing is independent of the previous one. The threshold refers to this symmetric transition law. The packer's response also matters. In a follow-up refit with $(h,\ell)=(8,4)$, both policies returned the same layout for all three histories ($a=1/3$), and every paired difference was zero. For the history above, the packer then puts experts 0 and 1 on separate devices. Adding expert 2 to either partially occupied device produces the same summed peak, 24 over the two distinct rows. The first-device tie rule places 2 with 0, leaving 3 with 1. The finished layout misses an available balanced split.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.478\textwidth]{recurrence.pdf}\hfill
+\includegraphics[width=.493\textwidth]{partitions.pdf}
+\caption{Transfer with identical per-expert marginals. Left, the exact difference in future peak/mean load for four experts at $(h,\ell)=(8,0)$. Above zero the historical layout increases the future peak. Right, 32 experts and four devices. Filled circles and intervals summarize the paired differences over 32 draws, each with one future partition per condition. Intervals are descriptive 95\% bootstraps across draws. Labels give the future partition and replica budget. Open diamonds average over all possible future four-expert hot sets for the same layouts.}
+\label{fig:mechanism}
+\end{figure*}
+
+\paragraph{Larger partitions and redundant copies.}
+We randomly partitioned 32 experts into eight groups of four. Every eight-step block activates each group once in random order. Active experts receive 288 assignments each and the remaining experts receive 32, totaling 2,048 on every step. We built four historical blocks, planned once, and scored the placement on two alternative eight-step futures. One retained the partition. The other drew a new one independently. The complete distribution of each expert's counts is identical in all blocks. The 32 partition draws were paired across futures and budgets.
+
+When future groups were retained, \Full{} and \Mean{} scored 1.045 and 1.518 with one copy per expert ($P=32$). At $P=40$ they scored 1.079 and 1.478. After one redraw per history the estimated differences were $+0.029$ and $+0.028$, respectively, and both intervals spanned zero (Figure~\ref{fig:mechanism}). The retained effect at $P=32$ must come from placement because each expert has exactly one copy.
+
+An exact follow-up removes the sampling variation from the future redraw. At a randomly chosen future step, every four-expert hot set is equally likely. With $P=32$ every device has eight different experts, so every layout has the same distribution of hot experts per device. Enumerating all $\binom{32}{4}=35{,}960$ sets gives expected $B=1.52558$ for either planner. The observed $+0.029$ is sampling variation around a known zero. With $P=40$, replication breaks that symmetry. Across the 32 historical draws, integrating over the same future sets gives a paired mean of $+0.02605$ [$+0.02257,+0.02940$]. Here the full-history layout paid a measurable penalty after an independent regrouping.
+
+\section{Forward replay on changing traffic}
+\paragraph{Workloads.}
+Each seeded trajectory has 32 experts, four devices, 40 copies, 32 warmup steps and 256 scored steps. At each step 1,024 tokens choose two distinct experts by weighted sampling without replacement. Baseline expert weight is one. Hot experts have weight 12, in groups of four. \emph{Uniform} uses baseline weights throughout. \emph{Fixed} keeps experts 0--3 hot. \emph{Alternating} makes either 0--3 or 4--7 hot, switching every 16 steps. Its initial phase is $(5+7s)\bmod32$ for seed $s$. \emph{Burst} turns on 0--3 for eight steps starting at scored step 32, then returns to uniform. \emph{Migration} switches permanently from 0--3 to 4--7 at scored step 32. The default $H=32$ spans both halves of the alternating cycle, and the policy replans every $R=8$ steps. At each update all four policies see counts from the same preceding steps.
+
+\paragraph{Statistical unit.}
+Seeds 100--109 were fixed before formal runs. Five workloads, four policies and ten seeds yield 200 policy trajectories. We average outcomes within each trajectory and pair policies by seed within scenario. Percentile intervals resample whole paired differences 10,000 times with a fixed generator. They describe variability across the ten sampled seeds. They are marginal intervals for individual contrasts. Correlated time steps share a plan and do not supply additional replicates. We also compute the 95th percentile of steps within each trajectory, then average those percentiles across seeds.
+
+\begin{table*}[t]\centering
+\caption{Future mean peak/mean device load on the five synthetic workloads. Each policy column averages ten trajectories. The last three columns are paired differences on those same seeds, with the descriptive 95\% interval on the within-DeepInfer contrast. Smaller $B$ is better.}
+\label{tab:core}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrrr@{}}\toprule
+Workload & \Frozen{} & \Eplb{} & \Full{} & \Mean{} & EPLB$-$Frozen & Full$-$EPLB & Full$-$Mean [interval]\\\midrule
+\input{core-table}
+\\\bottomrule\end{tabular}
+\end{table*}
+
+\paragraph{A period that the mean conceals.}
+On the alternating workload \Full{} beat \Mean{} on every seed. Its average $B$ was 1.0347, against 1.1711 for \Mean{}, and its average within-trajectory 95th percentile was 1.0711 against 1.4170. A history spanning a complete cycle gives the two groups similar means, even though only one group is hot at a time. Retaining the rows lets the planner distribute the two groups with these separate peaks in view. The fixed-hotspot case, by contrast, had $\Delta B=-0.0002$. Both inputs support a near-balanced layout for the same persistent hot experts. Uniform traffic likewise left little room between policies. The eight-step burst gave \Full{} lower average $B$ on five of ten seeds, with the paired interval spanning zero (Table~\ref{tab:core}).
+
+\begin{figure*}[t]\centering
+\includegraphics[width=.48\textwidth]{core-effects.pdf}\hfill
+\includegraphics[width=.485\textwidth]{migration.pdf}
+\caption{Left, each light point is one seed's \Full{} minus \Mean{} difference. Dark points and segments show paired means and descriptive 95\% intervals. Right, migration aligned to the switch at zero. Each horizontal segment averages the next eight steps across all ten seeds. The frozen policy keeps its initial hotspot allocation. The second peak for the two mean-input planners occurs 16 steps after the switch.}
+\label{fig:core}
+\end{figure*}
+
+\paragraph{A switch that updates can follow.}
+For persistent migration, periodic \Eplb{} reduced $B$ by 0.4490 relative to its own frozen initialization (paired interval $[-0.6379,-0.2616]$). Both see only pre-switch traffic when planning the first changed block. The mean $B$ of all four policies then lies between 1.56 and 1.62. Two updates later the 32-step historical window contains 16 steps from each regime. \Mean{} reaches 1.244 in that block while \Full{} averages 1.032 (Figure~\ref{fig:core}). Across the entire trajectory their difference is $-0.0077$. The counterfactual with a frozen layout thus answers a different question from the within-planner input change.
+
+\begin{table}[t]\centering
+\caption{Changing total copies $P$ or historical length $H$. Every row scores the same 256 steps per seed. The default $(40,32)$ appears once.}
+\label{tab:sens}
+\small\setlength{\tabcolsep}{3.9pt}
+\begin{tabular}{@{}rr r@{ }r r@{ }r@{}}\toprule
+&&\multicolumn{2}{c}{Fixed hotspots}&\multicolumn{2}{c}{Migration}\\
+$P$ & $H$ & \Full{} & \Mean{} & \Full{} & \Mean{}\\\midrule
+\input{sensitivity-table}
+\\\bottomrule\end{tabular}
+\end{table}
+\paragraph{Budget and observation length.}
+For fixed hotspots \Full{} averaged 1.0422, 1.0319 and 1.0297 as the budget rose from 32 to 40 to 48 copies. The smaller second reduction also appears under migration (Table~\ref{tab:sens}). For the history comparison we prepended 96 independent fixed-hotspot steps to each original trace and let each policy see only its trailing $H$ steps before the common evaluation start. A longer history did not systematically improve balance. For migration, \Mean{} had its highest average $B$ at $H=32$ of the three lengths tested, whereas \Full{} had its highest at 128. Window length changes how old and new hotspot counts meet at the update boundary. A single ranking of historical lengths would discard that dependence.
+
+\paragraph{Planner overhead and turnover.}
+On the archived 32-expert fixed-hotspot history from formal seed 100, median upstream planning times were 0.60, 1.53 and 1.51\,ms for \Eplb{}, \Full{} and \Mean{}. Including adaptation and validation gave 1.29, 2.24 and 2.30\,ms. We used 3 warmups and 15 timed calls on one thread of an Intel Core i9-13900H with PyTorch 2.6.0 CPU. Across the 50 core traces, the frozen control took a median 1.54 ms to initialize and 0.010 ms on its 1,550 later cached calls. On fixed hotspots, \Full{} still changed 61.3\% of the 40 slots per update on average while achieving nearly the same $B$ as \Mean{}. The objective in Equation~\ref{eq:pack} has no penalty for changing residents.
+
+\section{Replay of recorded expert choices}
+The ExpertCacheBenchmark sample contains 100 requests and 512 generated positions per request from DeepSeek-V4-Flash-w8a8-mtp. We used only the recorded expert IDs. For each routed layer and token the recording contains six distinct choices from 256 experts. Layers 0--2 are placeholders in the source manifest. We fixed layers 3, 22 and 42 before evaluation to span the recorded stack. The published sample contains 29 math, 10 chat, 28 agent and 33 coding requests. All 100 source arrays passed the producer's hashes~\citep{routes2026}.
+
+We randomly permuted the sorted request IDs with a fixed seed and formed ten disjoint batches of ten. Within each batch, position $t$ of each request contributes six assignments to constructed decode step $t$, totaling 60 per layer. The original capture used concurrency four. Aligning output positions is an explicit scheduling choice for replay. It preserves within-request ordering and discards timing between requests. With $P=320$, $G=4$, $H=32$ and $R=8$, each plan serves the next eight positions, giving 480 scored positions per batch. For the primary summary we average the three layers \emph{within} batch before resampling the ten batches. As a batch-size check we pair adjacent batches to make five batches of twenty and repeat layer 22. The intervals condition on this corpus, its chosen layers and each grouping. The five larger batches reuse the same 100 requests.
+
+\begin{table*}[t]\centering
+\caption{Recorded decode routing. The four means and the paired interval use disjoint batches as units. The layer-mean row averages layers within each ten-request batch. The right columns give mean changed-slot fractions per replan.}
+\label{tab:routes}
+\small\setlength{\tabcolsep}{4.3pt}
+\begin{tabular}{@{}rlrrrrrrr@{}}\toprule
+Batch & Layer & \Frozen{} & \Eplb{} & \Full{} & \Mean{} & Full$-$Mean [interval] & $C/P$ Full & $C/P$ Mean\\\midrule
+\input{routes-table}
+\\\bottomrule\end{tabular}
+\end{table*}
+
+\paragraph{A smaller effect across three layers.}
+Layer-averaged $B$ fell from 1.2149 to 1.2051, a difference of $-0.0098$ with a batch-paired interval of $[-0.0127,-0.0069]$. At 60 assignments across four devices, a 0.0098 difference in the ratio corresponds to about 0.147 assignment-equivalents per step on the busiest device. All ten batches favored \Full{} after averaging layers. Within each individual layer, one of the ten batches favored \Mean{} (Figure~\ref{fig:batches}). At the middle layer, increasing batch size from ten to twenty lowered absolute imbalance for every policy, and the \Full{} minus \Mean{} difference narrowed from $-0.0123$ to $-0.0077$. The ten-request layer-averaged 95th percentile was 1.3960 for \Full{} and 1.4142 for \Mean{}. The recorded effect is roughly an order of magnitude smaller than in the periodic synthetic workload. Directly attributing the gap to recurrence would require controlling the many other differences, including expert count, batch density and model routing.
+
+\begin{figure}[t]\centering
+\includegraphics[width=.97\columnwidth]{recorded-batches.pdf}
+\caption{Paired differences on recorded routes. A light line follows one fixed batch across the three sampled layers. The dark line is the mean of the ten batches. Positive values indicate more imbalance for \Full{}.}
+\label{fig:batches}
+\end{figure}
+
+\paragraph{Batch construction.}
+A follow-up crosses the original request grouping with a second random grouping and aligns requests either at the same output positions or at request-specific offsets drawn between 0 and 32. At layer 22, every arm retains ten requests per step and scores 448 positions after warmup. For the original grouping, changing from aligned to offset positions moves the contrast from $-0.0125$ to $-0.0103$. For the new grouping it moves from $-0.0118$ to $-0.0080$. The sign persists under these changes, but the four arms reuse the same requests. The offset condition crops different positions from individual requests and never changes batch occupancy.
+
+\paragraph{Two checks on the proxy.}
+With 60 assignments for 320 slots, fractionally splitting a single assignment across replicas can understate the busiest rank's load. As a supplementary check we replayed exactly the same layouts, assigning whole tasks round-robin across each expert's physical slots. A cursor advances by the expert's prior task count, including warmup. Eight fixed initial offset vectors are shared across strategies. Averaging these offsets within each batch raised the layer-averaged ratios to 1.2396 for \Full{} and 1.2519 for \Mean{}. Their paired difference was $-0.0124$ $[-0.0148,-0.0098]$. Across the eight initializations the batch-averaged contrast ranged from $-0.0138$ to $-0.0114$.
+
+On the primary recorded replay, the fixed-label change fractions were 0.611 for \Full{} and 0.608 for \Mean{} (Table~\ref{tab:routes}). Both policies thus changed about 195 of the 320 resident slots per eight-step update. Giving each replan the most favorable of all $4!$ device relabelings lowered these to 0.597 and 0.600. Most nominal slot turnover therefore persisted even under a favorable matching. To convert a resident change into bytes or elapsed time one would need the layer weights, weight-reuse rules, network topology and overlap schedule.
+
+\section{Which decision uses the history?}
+The two native \Full{} and \Mean{} runs allow both allocation and packing to respond. After inspecting the primary results, we crossed the two inputs for the alternating workload and the primary recorded replay. For each historical window we retained DeepInfer's ordered list of allocated replicas, then called its released packing routine with either the full or repeated-mean rows. The two same-input combinations reproduced both native physical slot maps at \emph{every} update. The hybrids changed only the historical information given to the allocator or the packer.
+
+Let $Y_{ij}$ be future mean $B$ when allocation uses input $i$ and packing uses $j$, each $F$ or $M$. From baseline $Y_{MM}$, the allocation-only contrast is $Y_{FM}-Y_{MM}$ and the packing-only contrast is $Y_{MF}-Y_{MM}$. The remaining interaction is $Y_{FF}-Y_{FM}-Y_{MF}+Y_{MM}$. These sum to the joint change. Holding allocation at its mean-input value keeps per-expert replica counts and the physical order presented to the packer fixed.
+
+\begin{table*}[t]\centering
+\caption{Giving the historical rows to allocation, packing or both. Each contrast is relative to using repeated means in both stages. The interaction subtracts both single-stage effects from the joint effect. Intervals pair ten synthetic seeds or ten request batches, with layers averaged within batch.}
+\label{tab:factor}
+\small\setlength{\tabcolsep}{5pt}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+&\multicolumn{2}{c}{Alternating hotspots}&\multicolumn{2}{c}{Recorded routes, batch 10}\\
+Historical rows given to & Mean $B$ & Difference [interval] & Mean $B$ & Difference [interval]\\\midrule
+\input{factorial-table}
+\\\bottomrule\end{tabular}
+\end{table*}
+
+Changing only the packing input gave $-0.1392$ on alternating traffic and $-0.0081$ on the recorded routes. On alternating traffic it slightly exceeded the entire native benefit in magnitude. The allocation-only contrast there was $+0.0090$, and its interval included zero. On the recorded replay the allocation-only difference was $-0.0006$ and its interval spanned zero (Table~\ref{tab:factor}). For these two workloads, a planner already committed to the mean-based replica counts could recover most of the observed improvement by exposing the step vectors to the packer. Other budgets, allocation rules and workloads could change the interaction.
+
+\section{Relation to prior evidence}
+Huang and colleagues compared mean-load and Pearson anti-correlation placement on held-out activations. Their results showed that negatively correlated expert loads could guide colocation in a translation decoder. Pan and colleagues' 3D-MoE groups experts with per-step loads, minimizes the sum of group load ranges as one objective, and tests future windows and a code-to-math shift. A public DeepInfer walkthrough also evaluates a historical placement on later loads, including a shifting-hotspot exercise. Each tests whether historical load structure carries over to later steps. Our matched-marginal interventions quantify exactly when a previously useful pairing becomes harmful in one family. The crossed policy inputs then identify which stage of an existing released planner accounts for a measured difference~\citep{huang2024efficient,pan2026complementarity,learndeepinfer2026s12}.
+
+Yu and colleagues used expert activity during prefill to guide remapping and duplication for decode and tested on eight H100 GPUs. CRAFT studies the marginal value of allocating replication memory across layers. EasyBalance changes the execution schedule across layers. Relief chooses how to divide a current step's tokens between replicas that are already resident. These decisions can all affect a slow rank, but they have different information, decision times and costs. Their hardware measurements establish performance consequences for their respective systems. The quantity we isolate is the transfer of past within-step load structure to a fixed-capacity placement used later~\citep{yu2026patterns,zhao2026craft,wu2026easybalance,li2026relief}.
+
+\section{Limits and implications}
+A planner can lower $B$ while spending more time planning or moving weights. Our single-layer load model assumes equal expert costs, homogeneous devices and unchanged logical routing. It omits communication, kernel efficiency, synchronization and competition with other layers. Recorded route IDs replace a synthetic routing generator, but the batch construction, replica dispatch and device loads are still modeled. One checkpoint, three layers, constructed batches and synthetic switching laws leave substantial uncertainty about other serving workloads. The fixed addend used for tie handling and the slot order also make the measurements implementation-specific.
+
+In the alternating and recorded workloads, changing the input to packing while holding replica counts fixed preserved most of the load reduction. Retaining rows helped substantially when the identities of simultaneously busy experts persisted, even with one copy per expert. After independent regrouping the expected gain was exactly zero with one copy per expert. With 40 slots the history-informed plans performed worse on average across the 32 fitted histories. On recorded routes the reduction was smaller and came with substantial slot turnover for both policies. A deployment would need to measure how much of the busiest rank's saved work survives the cost of moving weights between updates.
+
+\paragraph{Reproducibility.}
+The companion repository, \texttt{moe-eplb}, fixes the protocol at commit \texttt{bc9fede} and the study runner at \texttt{7dda80c}. Using the environment in its root README, \texttt{python -m experiments.reproduce build} checks device loads against raw slot maps and rebuilds the tables, figures and PDF. Add \texttt{--rerun} to repeat all planner calls.
+
+\bibliography{references}
+\bibliographystyle{mlsys2026}
+\end{document}
