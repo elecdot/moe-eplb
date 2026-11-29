@@ -1,0 +1,709 @@
+{
+  "dataset": "pachi33/ExpertCacheBenchmark",
+  "revision": "e57d183b4bf9f0b6bc083c7cf804843b4a7d60a0",
+  "source_manifest": "router_results_sample100/benchmark.json",
+  "source_manifest_sha256": "a9aefe1a35c82cc7140cfcaeaf1381bc21af0fcaa9da4c0929ff7815c9d678e8",
+  "model": "DeepSeek-V4-Flash-w8a8-mtp",
+  "requests": [
+    {
+      "id": "agent-07-000011@assistant-0018",
+      "sample": "agent-07-000011",
+      "task": "agent",
+      "path": "router_results_sample100/routes/002011__agent-07-000011_assistant-0018.npy",
+      "sha256": "e7526890939f2ad5eedb978c60dfe56dc3fa8b636d8becc8420a1f30208ff043"
+    },
+    {
+      "id": "agent-07-000053@assistant-0008",
+      "sample": "agent-07-000053",
+      "task": "agent",
+      "path": "router_results_sample100/routes/002053__agent-07-000053_assistant-0008.npy",
+      "sha256": "1e30c8d224f7b28e1bdc18f02c7a6c8dee3190a046acf62707d83d67a7d523ae"
+    },
+    {
+      "id": "agent-07-000057@assistant-0004",
+      "sample": "agent-07-000057",
+      "task": "agent",
+      "path": "router_results_sample100/routes/002057__agent-07-000057_assistant-0004.npy",
+      "sha256": "2a22ff00ed442c8bb067706d6a5d47bcfb9d911a26875d4aca0d0a7d37d3300b"
+    },
+    {
+      "id": "agent-07-000080@assistant-0002",
+      "sample": "agent-07-000080",
+      "task": "agent",
+      "path": "router_results_sample100/routes/002080__agent-07-000080_assistant-0002.npy",
+      "sha256": "7153dc7fd65aa9ec8e34a18a48fa930dfac6c7a62dff44e2a49b078965e88a75"
+    },
+    {
+      "id": "agent-07-000099@assistant-0014",
+      "sample": "agent-07-000099",
+      "task": "agent",
+      "path": "router_results_sample100/routes/002099__agent-07-000099_assistant-0014.npy",
+      "sha256": "c5bfbb1efa6b21520eecd1b1853d9a771d9c4067db5ecdeb60cf65783cf8b381"
+    },
+    {
+      "id": "agent-07-000121@assistant-0016",
+      "sample": "agent-07-000121",
+      "task": "agent",
+      "path": "router_results_sample100/routes/002121__agent-07-000121_assistant-0016.npy",
+      "sha256": "f3a29dcb5e4020839ef8b191b125762b9b3019464d66ab7360af5c3b81aa0347"
+    },
+    {
+      "id": "agent-07-000126@assistant-0006",
+      "sample": "agent-07-000126",
+      "task": "agent",
+      "path": "router_results_sample100/routes/002126__agent-07-000126_assistant-0006.npy",
+      "sha256": "08eed7ed2e5179598f647ee9c4b9c3f05b80b9b50bd7863ffd2972e30601e485"
+    },
+    {
+      "id": "agent-07-000210@assistant-0004",
+      "sample": "agent-07-000210",
+      "task": "agent",
+      "path": "router_results_sample100/routes/002210__agent-07-000210_assistant-0004.npy",
+      "sha256": "94ad52280f7f74e519c5bfd19955aafef67ced4007083dfb1b03a1fed9c606f5"
+    },
+    {
+      "id": "agent-07-000232@assistant-0014",
+      "sample": "agent-07-000232",
+      "task": "agent",
+      "path": "router_results_sample100/routes/002232__agent-07-000232_assistant-0014.npy",
+      "sha256": "b281d3d20af7bbfc82ddc49cdd1fbcda7e5146c962f0f4d4007789f3027e01ea"
+    },
+    {
+      "id": "agent-07-000242@assistant-0010",
+      "sample": "agent-07-000242",
+      "task": "agent",
+      "path": "router_results_sample100/routes/002242__agent-07-000242_assistant-0010.npy",
+      "sha256": "0525736cb91dadcdad2c6fa59f2238d8c990be1182cb249ec2d5ebeb0b7207b2"
+    },
+    {
+      "id": "agent-07-000243@assistant-0004",
+      "sample": "agent-07-000243",
+      "task": "agent",
+      "path": "router_results_sample100/routes/002243__agent-07-000243_assistant-0004.npy",
+      "sha256": "ce73f748b73442a2e856a187983bf4b203a01b13b7d42c33885259e6d198980c"
+    },
+    {
+      "id": "agent-07-000278@assistant-0006",
+      "sample": "agent-07-000278",
+      "task": "agent",
+      "path": "router_results_sample100/routes/002278__agent-07-000278_assistant-0006.npy",
+      "sha256": "a18e8596b98d142cb9f97135d36fb4638b051611f9f2bb0821f6ea7f6a22596d"
+    },
+    {
+      "id": "agent-07-000312@assistant-0008",
+      "sample": "agent-07-000312",
+      "task": "agent",
+      "path": "router_results_sample100/routes/002312__agent-07-000312_assistant-0008.npy",
+      "sha256": "e627bfe7c96c7f54f3bbf10436a73b3b91d68984dd31604160deb637be760d17"
+    },
+    {
+      "id": "agent-07-000326@assistant-0008",
+      "sample": "agent-07-000326",
+      "task": "agent",
+      "path": "router_results_sample100/routes/002326__agent-07-000326_assistant-0008.npy",
+      "sha256": "acd720d07d84977973c176912817b56d8701620d373870f5489152eec44e803a"
+    },
+    {
+      "id": "agent-07-000358@assistant-0002",
+      "sample": "agent-07-000358",
+      "task": "agent",
+      "path": "router_results_sample100/routes/002358__agent-07-000358_assistant-0002.npy",
+      "sha256": "94e745aa6cc6299e503addd7678208a9980b11d094f886ddddfeb258d2f04da6"
+    },
+    {
+      "id": "agent-07-000387@assistant-0004",
+      "sample": "agent-07-000387",
+      "task": "agent",
+      "path": "router_results_sample100/routes/002387__agent-07-000387_assistant-0004.npy",
+      "sha256": "2ccdae355e315313bac044296e50d153a18b3a1672a073c81dfdceecd87c8da4"
+    },
+    {
+      "id": "agent-07-000411@assistant-0016",
+      "sample": "agent-07-000411",
+      "task": "agent",
+      "path": "router_results_sample100/routes/002411__agent-07-000411_assistant-0016.npy",
+      "sha256": "55f1325e6e38dbb3cafc863aa4da555a8fbda3495660040aa9bf855dfde918f0"
+    },
+    {
+      "id": "agent-07-000485@assistant-0006",
+      "sample": "agent-07-000485",
+      "task": "agent",
+      "path": "router_results_sample100/routes/002485__agent-07-000485_assistant-0006.npy",
+      "sha256": "33e988dbe67a800e636b2762284f0b041a04cffe9951420483dfdc974303596b"
+    },
+    {
+      "id": "agent-08-000029@assistant-0018",
+      "sample": "agent-08-000029",
+      "task": "agent",
+      "path": "router_results_sample100/routes/002529__agent-08-000029_assistant-0018.npy",
+      "sha256": "200f6ee33451938fb994b31dfbd3f08044d942cfc5bd130b5fb2b1c0c0dbe372"
+    },
+    {
+      "id": "agent-08-000062@assistant-0018",
+      "sample": "agent-08-000062",
+      "task": "agent",
+      "path": "router_results_sample100/routes/002562__agent-08-000062_assistant-0018.npy",
+      "sha256": "fbe248d89682bed355a2f09722639bd7af927356e775dba108b0ce135ac26b89"
+    },
+    {
+      "id": "agent-08-000122@assistant-0010",
+      "sample": "agent-08-000122",
+      "task": "agent",
+      "path": "router_results_sample100/routes/002622__agent-08-000122_assistant-0010.npy",
+      "sha256": "b6b9334c6b81d391628bc02ae05a79236bc9fd16504393ad3ae80162759a2a3e"
+    },
+    {
+      "id": "agent-08-000291@assistant-0012",
+      "sample": "agent-08-000291",
+      "task": "agent",
+      "path": "router_results_sample100/routes/002791__agent-08-000291_assistant-0012.npy",
+      "sha256": "a262a24b6b57e28046c19b524be6aa8db13cae885cb6f0fa03ee5240f731ffc4"
+    },
+    {
+      "id": "agent-08-000313@assistant-0036",
+      "sample": "agent-08-000313",
+      "task": "agent",
+      "path": "router_results_sample100/routes/002813__agent-08-000313_assistant-0036.npy",
+      "sha256": "89199e5a161fc3d6695664778a616ad4eadae219a45cb21b1b11bcb27faf1e90"
+    },
+    {
+      "id": "agent-08-000322@assistant-0016",
+      "sample": "agent-08-000322",
+      "task": "agent",
+      "path": "router_results_sample100/routes/002822__agent-08-000322_assistant-0016.npy",
+      "sha256": "936f016e855d05ec1d5fc4678c748684a1b0a6975a2c38df1bc8fb85811e0dac"
+    },
+    {
+      "id": "agent-08-000401@assistant-0020",
+      "sample": "agent-08-000401",
+      "task": "agent",
+      "path": "router_results_sample100/routes/002901__agent-08-000401_assistant-0020.npy",
+      "sha256": "ae90ca6e883c8dd2f7a8029f4826492ebe611ea22c9b2b82c78f5e4b7991bfd1"
+    },
+    {
+      "id": "agent-08-000419@assistant-0016",
+      "sample": "agent-08-000419",
+      "task": "agent",
+      "path": "router_results_sample100/routes/002919__agent-08-000419_assistant-0016.npy",
+      "sha256": "d5fa929a1e1ce17451ab028b615524e0f66341704e99cf2c92b651a69f7afd8c"
+    },
+    {
+      "id": "agent-08-000437@assistant-0026",
+      "sample": "agent-08-000437",
+      "task": "agent",
+      "path": "router_results_sample100/routes/002937__agent-08-000437_assistant-0026.npy",
+      "sha256": "00eb884ac36b01b030b97c9b31646d888ad55aef19391e0443bd0184878ae646"
+    },
+    {
+      "id": "agent-08-000496@assistant-0022",
+      "sample": "agent-08-000496",
+      "task": "agent",
+      "path": "router_results_sample100/routes/002996__agent-08-000496_assistant-0022.npy",
+      "sha256": "a948b0154faca15a9cb61ea9358b66633ebbfa1fff8cbb7483dcfb86bf52e4c5"
+    },
+    {
+      "id": "chat-03-000049@assistant-0008",
+      "sample": "chat-03-000049",
+      "task": "chat",
+      "path": "router_results_sample100/routes/001049__chat-03-000049_assistant-0008.npy",
+      "sha256": "e13b4a991ad2cdc5b80a7bc4b51010032d7ed523392e81956d61d492d2a6adbc"
+    },
+    {
+      "id": "chat-03-000116@assistant-0004",
+      "sample": "chat-03-000116",
+      "task": "chat",
+      "path": "router_results_sample100/routes/001116__chat-03-000116_assistant-0004.npy",
+      "sha256": "3052090b24dbc6f78b64e300a0e4ec00c72c28d00abf6d0291b8868e0f865522"
+    },
+    {
+      "id": "chat-03-000205@assistant-0002",
+      "sample": "chat-03-000205",
+      "task": "chat",
+      "path": "router_results_sample100/routes/001205__chat-03-000205_assistant-0002.npy",
+      "sha256": "6bc51d6789c445ada1084eec7477d3f582ff28a7d93df1d296c1d297ebba780a"
+    },
+    {
+      "id": "chat-04-000099@assistant-0002",
+      "sample": "chat-04-000099",
+      "task": "chat",
+      "path": "router_results_sample100/routes/001349__chat-04-000099_assistant-0002.npy",
+      "sha256": "73e643208a97acc32da544f44eb19a0f02460d0313ae142c25a765dc79d85084"
+    },
+    {
+      "id": "chat-04-000131@assistant-0002",
+      "sample": "chat-04-000131",
+      "task": "chat",
+      "path": "router_results_sample100/routes/001381__chat-04-000131_assistant-0002.npy",
+      "sha256": "3568b57b76dee6f5d2cef59b5e4c2ed91cdb278f21d9c583432b001a911eac66"
+    },
+    {
+      "id": "chat-06-000014@assistant-0004",
+      "sample": "chat-06-000014",
+      "task": "chat",
+      "path": "router_results_sample100/routes/001764__chat-06-000014_assistant-0004.npy",
+      "sha256": "e4871c8ed028ac2cc7b227b021ce0f10509311566a654edd172afa013d1a93a6"
+    },
+    {
+      "id": "chat-06-000123@assistant-0006",
+      "sample": "chat-06-000123",
+      "task": "chat",
+      "path": "router_results_sample100/routes/001873__chat-06-000123_assistant-0006.npy",
+      "sha256": "8dbec4e95e7f5e3fba734a3e5727f2ea054abb95e7bf9759bc5050fb950f3e68"
+    },
+    {
+      "id": "chat-06-000132@assistant-0010",
+      "sample": "chat-06-000132",
+      "task": "chat",
+      "path": "router_results_sample100/routes/001882__chat-06-000132_assistant-0010.npy",
+      "sha256": "8875d6c7ed3ae65fc25d75466941fe2d4c177c9b1936c55edbcf565aaed377b3"
+    },
+    {
+      "id": "chat-06-000189@assistant-0004",
+      "sample": "chat-06-000189",
+      "task": "chat",
+      "path": "router_results_sample100/routes/001939__chat-06-000189_assistant-0004.npy",
+      "sha256": "ee6e14e71b00013d8b64743b31ebc0ba06110b8dd41ad588db083eef40cec3d4"
+    },
+    {
+      "id": "chat-06-000237@assistant-0006",
+      "sample": "chat-06-000237",
+      "task": "chat",
+      "path": "router_results_sample100/routes/001987__chat-06-000237_assistant-0006.npy",
+      "sha256": "c2976cf075daf9f75b115d424133db805be99c19965a99d30f44d47b2a015a38"
+    },
+    {
+      "id": "coding_swe-09-000010@assistant-0136",
+      "sample": "coding_swe-09-000010",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003010__coding_swe-09-000010_assistant-0136.npy",
+      "sha256": "910a9b2ae0c97d9ea95017aa16c1566641818cbff4a1d6c442f206cd72410bfb"
+    },
+    {
+      "id": "coding_swe-09-000067@assistant-0060",
+      "sample": "coding_swe-09-000067",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003067__coding_swe-09-000067_assistant-0060.npy",
+      "sha256": "be0c04f9c22a50b11ec349422fff3422a35cba08f8dbf3e75fe86698cc92a7d2"
+    },
+    {
+      "id": "coding_swe-09-000083@assistant-0138",
+      "sample": "coding_swe-09-000083",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003083__coding_swe-09-000083_assistant-0138.npy",
+      "sha256": "aecace73602d1d2153fca1100ef7707f675dfea090c690ddaecc58c78a95bf0f"
+    },
+    {
+      "id": "coding_swe-09-000167@assistant-0080",
+      "sample": "coding_swe-09-000167",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003167__coding_swe-09-000167_assistant-0080.npy",
+      "sha256": "29ed8245ecd545e239395e90ccb7e578b5be126bf69db44d2135249ca16ae50b"
+    },
+    {
+      "id": "coding_swe-09-000198@assistant-0142",
+      "sample": "coding_swe-09-000198",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003198__coding_swe-09-000198_assistant-0142.npy",
+      "sha256": "cb5c2cd4849bbc214b884aa9228deb156d39f830fd6d07fee83f1c5f923870b3"
+    },
+    {
+      "id": "coding_swe-09-000207@assistant-0142",
+      "sample": "coding_swe-09-000207",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003207__coding_swe-09-000207_assistant-0142.npy",
+      "sha256": "bd0d6ca950850a818fac4207e778f999dc2af2d9b9bc2173b5cd4f11634ccfe5"
+    },
+    {
+      "id": "coding_swe-09-000217@assistant-0094",
+      "sample": "coding_swe-09-000217",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003217__coding_swe-09-000217_assistant-0094.npy",
+      "sha256": "0327efdbaaa8d8187cafdb79a09c88bee33c685fa717bb294017c701dae65458"
+    },
+    {
+      "id": "coding_swe-09-000230@assistant-0086",
+      "sample": "coding_swe-09-000230",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003230__coding_swe-09-000230_assistant-0086.npy",
+      "sha256": "b531b2b983918ba8760823ff22660feb22176e0dc24f21332647de9275adcabc"
+    },
+    {
+      "id": "coding_swe-09-000240@assistant-0114",
+      "sample": "coding_swe-09-000240",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003240__coding_swe-09-000240_assistant-0114.npy",
+      "sha256": "feb504e9124ba17c27c081892a1b5eaba821720fbdc22d355270ddf13a7dc4ea"
+    },
+    {
+      "id": "coding_swe-09-000267@assistant-0120",
+      "sample": "coding_swe-09-000267",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003267__coding_swe-09-000267_assistant-0120.npy",
+      "sha256": "e1cb340dfb899e5050282ac57021e655a38144a2512d70453deb536cd49bf68f"
+    },
+    {
+      "id": "coding_swe-09-000353@assistant-0120",
+      "sample": "coding_swe-09-000353",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003353__coding_swe-09-000353_assistant-0120.npy",
+      "sha256": "c43e8cfc5ac49f2b39cfa95583a776cfd0a001632dc41107c0f215c88108b717"
+    },
+    {
+      "id": "coding_swe-09-000363@assistant-0088",
+      "sample": "coding_swe-09-000363",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003363__coding_swe-09-000363_assistant-0088.npy",
+      "sha256": "c9a2c071fd038d507c7af94ed362d17d020d3d483b8904e1683669377921c2cb"
+    },
+    {
+      "id": "coding_swe-09-000369@assistant-0130",
+      "sample": "coding_swe-09-000369",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003369__coding_swe-09-000369_assistant-0130.npy",
+      "sha256": "dde65b6edbab53d34b6ceeb8bd400c43f4d6b44b7d6672817f5c81c9019bd8df"
+    },
+    {
+      "id": "coding_swe-09-000411@assistant-0080",
+      "sample": "coding_swe-09-000411",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003411__coding_swe-09-000411_assistant-0080.npy",
+      "sha256": "3b5766b103c1a3785d890311ed32ab5077be6c65b6720efd07d9dd30a7ccdab9"
+    },
+    {
+      "id": "coding_swe-09-000451@assistant-0114",
+      "sample": "coding_swe-09-000451",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003451__coding_swe-09-000451_assistant-0114.npy",
+      "sha256": "39199caa8c90abb1884ca41e6d42e274fe9d9d827e2f2f06be75d054f059b71d"
+    },
+    {
+      "id": "coding_swe-09-000484@assistant-0102",
+      "sample": "coding_swe-09-000484",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003484__coding_swe-09-000484_assistant-0102.npy",
+      "sha256": "66884a31f8749c4851e400cd4e929687464a1080ee4799d91804603de994972c"
+    },
+    {
+      "id": "coding_swe-10-000009@assistant-0002",
+      "sample": "coding_swe-10-000009",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003509__coding_swe-10-000009_assistant-0002.npy",
+      "sha256": "307c7ee9a9623f2392fcd63737e2be6bce9937186dc2a89e763d7639b4f06a42"
+    },
+    {
+      "id": "coding_swe-10-000036@assistant-0002",
+      "sample": "coding_swe-10-000036",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003536__coding_swe-10-000036_assistant-0002.npy",
+      "sha256": "83be7211636f5cfc77175274ba05de711254f016471d2c3399e8aa42b7727eb3"
+    },
+    {
+      "id": "coding_swe-10-000041@assistant-0002",
+      "sample": "coding_swe-10-000041",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003541__coding_swe-10-000041_assistant-0002.npy",
+      "sha256": "ad9585985ed3b9d343d65631136dc85c524f172ede18a0beb0a648e0df570667"
+    },
+    {
+      "id": "coding_swe-10-000058@assistant-0002",
+      "sample": "coding_swe-10-000058",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003558__coding_swe-10-000058_assistant-0002.npy",
+      "sha256": "fdc5ccb36f694d378402b1c46653c889a785b280f6f04d08c425087b0669c028"
+    },
+    {
+      "id": "coding_swe-10-000086@assistant-0002",
+      "sample": "coding_swe-10-000086",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003586__coding_swe-10-000086_assistant-0002.npy",
+      "sha256": "3d473c4d3974b2e21b642500f2f8b7187dc1a15f4c6a3239f2ea8920674920fc"
+    },
+    {
+      "id": "coding_swe-10-000088@assistant-0002",
+      "sample": "coding_swe-10-000088",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003588__coding_swe-10-000088_assistant-0002.npy",
+      "sha256": "4db89cb1e1ba398c49a219e0de3a0dcc55dc18ad1c101e9d75488c74ef1de208"
+    },
+    {
+      "id": "coding_swe-10-000106@assistant-0002",
+      "sample": "coding_swe-10-000106",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003606__coding_swe-10-000106_assistant-0002.npy",
+      "sha256": "19c287ad4c8302df1f58fcd940ee167bda7f3c46a1a11e5f6295519de629e455"
+    },
+    {
+      "id": "coding_swe-10-000176@assistant-0002",
+      "sample": "coding_swe-10-000176",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003676__coding_swe-10-000176_assistant-0002.npy",
+      "sha256": "d45d6085d8a7d4b9dfa949b0f12e8fc7cd107bacbfc918b9c31f00ccea22c3f9"
+    },
+    {
+      "id": "coding_swe-10-000195@assistant-0002",
+      "sample": "coding_swe-10-000195",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003695__coding_swe-10-000195_assistant-0002.npy",
+      "sha256": "34e80946eee74ad490ede604a04cc14bb0262df3e88a3ea37feb9ee330d47f35"
+    },
+    {
+      "id": "coding_swe-10-000204@assistant-0002",
+      "sample": "coding_swe-10-000204",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003704__coding_swe-10-000204_assistant-0002.npy",
+      "sha256": "d7f6ab98863756e8118253229799a5f86267a7398ad588dbb94f7f23bf1d2b34"
+    },
+    {
+      "id": "coding_swe-10-000209@assistant-0002",
+      "sample": "coding_swe-10-000209",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003709__coding_swe-10-000209_assistant-0002.npy",
+      "sha256": "ccbb3a8157096ea670a014ffb8b27ea18c5496fefcd97c1b2933b57d15bcae13"
+    },
+    {
+      "id": "coding_swe-10-000279@assistant-0002",
+      "sample": "coding_swe-10-000279",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003779__coding_swe-10-000279_assistant-0002.npy",
+      "sha256": "a857580b87de3d4b67572e384c0744d0f3f89a2b202e670ae5784ebfcc3355c1"
+    },
+    {
+      "id": "coding_swe-10-000287@assistant-0002",
+      "sample": "coding_swe-10-000287",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003787__coding_swe-10-000287_assistant-0002.npy",
+      "sha256": "83dc9c6144e30ad55c4c1a215d58529b5523a075b61184e9342b8534d4349349"
+    },
+    {
+      "id": "coding_swe-10-000300@assistant-0002",
+      "sample": "coding_swe-10-000300",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003800__coding_swe-10-000300_assistant-0002.npy",
+      "sha256": "7e475bfaaa542ab2ef17371a143d92a0a8c2e153c2cf868509924ae9680b9fc3"
+    },
+    {
+      "id": "coding_swe-10-000400@assistant-0002",
+      "sample": "coding_swe-10-000400",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003900__coding_swe-10-000400_assistant-0002.npy",
+      "sha256": "d07b81c57181c84abb8a28881966eef81ee905cde459aea0bd43fb829ee1fc7a"
+    },
+    {
+      "id": "coding_swe-10-000424@assistant-0002",
+      "sample": "coding_swe-10-000424",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003924__coding_swe-10-000424_assistant-0002.npy",
+      "sha256": "1cb51972f9393318f1b814c67e8226e64ce098561a8722b3ab364c33c06a106b"
+    },
+    {
+      "id": "coding_swe-10-000433@assistant-0002",
+      "sample": "coding_swe-10-000433",
+      "task": "coding_swe",
+      "path": "router_results_sample100/routes/003933__coding_swe-10-000433_assistant-0002.npy",
+      "sha256": "16ce03f021101355898960c1f4ec792e04ff861e4b026f17f4100a6c621b9617"
+    },
+    {
+      "id": "math-00-000001@assistant-0002",
+      "sample": "math-00-000001",
+      "task": "math",
+      "path": "router_results_sample100/routes/000001__math-00-000001_assistant-0002.npy",
+      "sha256": "d69c1dbcc53559f22189da0d3894bed6a6668b6f8d48c89a1fc76e32dcc39945"
+    },
+    {
+      "id": "math-00-000122@assistant-0002",
+      "sample": "math-00-000122",
+      "task": "math",
+      "path": "router_results_sample100/routes/000122__math-00-000122_assistant-0002.npy",
+      "sha256": "ec9a718f90df203f07b43d4a36b90419295bdad8683d3f56a45e57ec9f831c10"
+    },
+    {
+      "id": "math-00-000131@assistant-0002",
+      "sample": "math-00-000131",
+      "task": "math",
+      "path": "router_results_sample100/routes/000131__math-00-000131_assistant-0002.npy",
+      "sha256": "feaf55c979f6bd987d0088b88d42bb0a8127bcba3413572ba5054e66057cfcfd"
+    },
+    {
+      "id": "math-00-000175@assistant-0002",
+      "sample": "math-00-000175",
+      "task": "math",
+      "path": "router_results_sample100/routes/000175__math-00-000175_assistant-0002.npy",
+      "sha256": "e6d5553c00343f5d1e121039f485667bc0412b4d6f754626d4d8cbd0d45bbf8c"
+    },
+    {
+      "id": "math-00-000201@assistant-0002",
+      "sample": "math-00-000201",
+      "task": "math",
+      "path": "router_results_sample100/routes/000201__math-00-000201_assistant-0002.npy",
+      "sha256": "643ed8fc59ee240ad507168e5167a3b5481d89748f11ecc864956ea56225d198"
+    },
+    {
+      "id": "math-00-000229@assistant-0002",
+      "sample": "math-00-000229",
+      "task": "math",
+      "path": "router_results_sample100/routes/000229__math-00-000229_assistant-0002.npy",
+      "sha256": "55326087892ab9b213bb313c642593b1298f9ddbcaf99cd5a884bd543d690a60"
+    },
+    {
+      "id": "math-00-000237@assistant-0002",
+      "sample": "math-00-000237",
+      "task": "math",
+      "path": "router_results_sample100/routes/000237__math-00-000237_assistant-0002.npy",
+      "sha256": "1bfec67c31129fb378750e094e23e80b59659f4fe9d44f942d0d8c528720f357"
+    },
+    {
+      "id": "math-00-000257@assistant-0002",
+      "sample": "math-00-000257",
+      "task": "math",
+      "path": "router_results_sample100/routes/000257__math-00-000257_assistant-0002.npy",
+      "sha256": "01133a0d0b16a780e59c37cb4c12c6d930b0cfd9c99d2aa78bd38185fd4dd81f"
+    },
+    {
+      "id": "math-00-000261@assistant-0002",
+      "sample": "math-00-000261",
+      "task": "math",
+      "path": "router_results_sample100/routes/000261__math-00-000261_assistant-0002.npy",
+      "sha256": "9d3f1f1f19f073265f4a4b8781f07fc5fbb3a66a0ebc22a30f903e46d29e1781"
+    },
+    {
+      "id": "math-00-000311@assistant-0002",
+      "sample": "math-00-000311",
+      "task": "math",
+      "path": "router_results_sample100/routes/000311__math-00-000311_assistant-0002.npy",
+      "sha256": "84d76354903decc0ab774c682509b8a16a63f61a4fb19b83335013ce55d2a43d"
+    },
+    {
+      "id": "math-00-000316@assistant-0002",
+      "sample": "math-00-000316",
+      "task": "math",
+      "path": "router_results_sample100/routes/000316__math-00-000316_assistant-0002.npy",
+      "sha256": "5eaa8375adaf4c059e279ec95023c2e692bd170b5d661831e65a8480371aa227"
+    },
+    {
+      "id": "math-00-000324@assistant-0002",
+      "sample": "math-00-000324",
+      "task": "math",
+      "path": "router_results_sample100/routes/000324__math-00-000324_assistant-0002.npy",
+      "sha256": "25bd5f33b1a1ff4b76975e7200f9063bb036b55196c75788feda873664373fc2"
+    },
+    {
+      "id": "math-00-000371@assistant-0002",
+      "sample": "math-00-000371",
+      "task": "math",
+      "path": "router_results_sample100/routes/000371__math-00-000371_assistant-0002.npy",
+      "sha256": "f3e40bc84f111a649b5ed9e20101d2629ced8913661afcdfaf17db5e531596a0"
+    },
+    {
+      "id": "math-00-000394@assistant-0002",
+      "sample": "math-00-000394",
+      "task": "math",
+      "path": "router_results_sample100/routes/000394__math-00-000394_assistant-0002.npy",
+      "sha256": "c5e30c46dfc5363132a3a91c10da2a01c1908ac660baa67a1a2ba760b6256a2e"
+    },
+    {
+      "id": "math-00-000398@assistant-0002",
+      "sample": "math-00-000398",
+      "task": "math",
+      "path": "router_results_sample100/routes/000398__math-00-000398_assistant-0002.npy",
+      "sha256": "e40abfb3048cd7457f5172295c19883305464cc3e3f0122653fddebcdd3c38ac"
+    },
+    {
+      "id": "math-01-000019@assistant-0002",
+      "sample": "math-01-000019",
+      "task": "math",
+      "path": "router_results_sample100/routes/000419__math-01-000019_assistant-0002.npy",
+      "sha256": "938fdae36c795a2e3aaecf7b5030297b80849e20f080c3627336a38360bcb47b"
+    },
+    {
+      "id": "math-01-000054@assistant-0002",
+      "sample": "math-01-000054",
+      "task": "math",
+      "path": "router_results_sample100/routes/000454__math-01-000054_assistant-0002.npy",
+      "sha256": "fe5630b1169bd29a4614bd3ae53ab7c35e6455e607ddfda9ab6e2e191b53d86c"
+    },
+    {
+      "id": "math-01-000071@assistant-0002",
+      "sample": "math-01-000071",
+      "task": "math",
+      "path": "router_results_sample100/routes/000471__math-01-000071_assistant-0002.npy",
+      "sha256": "bee3b4ec480387457f85e55bcc242dfc1b76eb0014a04aa5f121b2182c637bc6"
+    },
+    {
+      "id": "math-01-000073@assistant-0002",
+      "sample": "math-01-000073",
+      "task": "math",
+      "path": "router_results_sample100/routes/000473__math-01-000073_assistant-0002.npy",
+      "sha256": "acbd6996ab4f1790a12b998905c6c3a298bc07066421e1ef7254ba5d42ebd84f"
+    },
+    {
+      "id": "math-01-000117@assistant-0002",
+      "sample": "math-01-000117",
+      "task": "math",
+      "path": "router_results_sample100/routes/000517__math-01-000117_assistant-0002.npy",
+      "sha256": "7d1bf2253a1c6151ce1de7bb386cbe4db4387d1b7c60b87ede01bfa812a6827e"
+    },
+    {
+      "id": "math-02-000000@assistant-0004",
+      "sample": "math-02-000000",
+      "task": "math",
+      "path": "router_results_sample100/routes/000700__math-02-000000_assistant-0004.npy",
+      "sha256": "02c2859ed46d8957f43a6039fc87619995ac93585fdc05af45ce9863a5c9b1a8"
+    },
+    {
+      "id": "math-02-000060@assistant-0020",
+      "sample": "math-02-000060",
+      "task": "math",
+      "path": "router_results_sample100/routes/000760__math-02-000060_assistant-0020.npy",
+      "sha256": "09a4e33591faa84afd490901c3758ce0d0c5b1574f3939e4ebcf60c4e4d9e3e7"
+    },
+    {
+      "id": "math-02-000109@assistant-0012",
+      "sample": "math-02-000109",
+      "task": "math",
+      "path": "router_results_sample100/routes/000809__math-02-000109_assistant-0012.npy",
+      "sha256": "5c56e868cc7d27497b154df801a0d771ab2e82d55aa33c04f175eb1d34f6643b"
+    },
+    {
+      "id": "math-02-000122@assistant-0004",
+      "sample": "math-02-000122",
+      "task": "math",
+      "path": "router_results_sample100/routes/000822__math-02-000122_assistant-0004.npy",
+      "sha256": "7f75aa65a5153b4ace788f3b042e814328b7e57a7a67861ecfaf14f6e76b6b56"
+    },
+    {
+      "id": "math-02-000168@assistant-0018",
+      "sample": "math-02-000168",
+      "task": "math",
+      "path": "router_results_sample100/routes/000868__math-02-000168_assistant-0018.npy",
+      "sha256": "e823a4c3f08982735fc7924f4200d2f35a5f63ff8fc1dfcc1dde19901cdd2477"
+    },
+    {
+      "id": "math-02-000204@assistant-0004",
+      "sample": "math-02-000204",
+      "task": "math",
+      "path": "router_results_sample100/routes/000904__math-02-000204_assistant-0004.npy",
+      "sha256": "cd2a310dfa05d9b5d0b1dec887f18ec116498b518d0b978e121a38c5913f8844"
+    },
+    {
+      "id": "math-02-000210@assistant-0018",
+      "sample": "math-02-000210",
+      "task": "math",
+      "path": "router_results_sample100/routes/000910__math-02-000210_assistant-0018.npy",
+      "sha256": "2935eb1c1eb2bc257f6a2cf8bb547b23688d6f689a67b4c2dcdd18fa2f70fb63"
+    },
+    {
+      "id": "math-02-000235@assistant-0004",
+      "sample": "math-02-000235",
+      "task": "math",
+      "path": "router_results_sample100/routes/000935__math-02-000235_assistant-0004.npy",
+      "sha256": "609e88b63e31b73aecd6883e27bc95949e51794004f8bf9b114f235f2e0adb2b"
+    },
+    {
+      "id": "math-02-000281@assistant-0020",
+      "sample": "math-02-000281",
+      "task": "math",
+      "path": "router_results_sample100/routes/000981__math-02-000281_assistant-0020.npy",
+      "sha256": "82e802f0dd179a515b79c4edc79fd7b5092302fbdff7f11707776a689ef9cc8d"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "protocol": "placement-transfer-v1",
+  "core_sha256": "dab7949643b950bc1b8cd36c829ee0342ab9c6e947339cf46bd60720cee69f09",
+  "budget_scenarios": ["fixed", "migration"],
+  "additional_budgets": [32, 48],
+  "additional_histories": [8, 128],
+  "prefix_seed_offset": 700000,
+  "pairing": {
+    "exact_history": 32, "exact_future": 8, "exact_high": 8, "exact_low": 0,
+    "seeds": [1100, 1131], "E": 32, "G": 4, "budgets": [32, 40],
+    "H": 32, "R": 8, "group_size": 4, "high": 288, "low": 32
+  },
+  "routes": {
+    "revision": "e57d183b4bf9f0b6bc083c7cf804843b4a7d60a0",
+    "layers": [3, 22, 42], "batch": 10, "group_seed": 20261129,
+    "steps": 512, "E": 256, "G": 4, "P": 320, "H": 32, "R": 8,
+    "paired_batch_size": 20, "paired_batch_layer": 22
+  }
+}
